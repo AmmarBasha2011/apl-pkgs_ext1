@@ -1683,11 +1683,9 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بيرو_بايروس_خيارات` | `pyarrow.compute.PairwiseOptions` | دالة |
 | `بيرو_بايروس_ديف` | `pyarrow.compute.pairwise_diff` | دالة |
 | `بيرو_بايروس_ديف_تشيكيد` | `pyarrow.compute.pairwise_diff_checked` | دالة |
-| `بيرو_بروتوكول_دف_قطعة_إلى_بيرو` | `pyarrow.interchange.from_dataframe.protocol_df_chunk_to_pyarrow` | دالة |
 | `بيرو_بروجيكت_عقدة_خيارات` | `pyarrow.acero.ProjectNodeOptions` | دالة |
 | `بيرو_بوتوم_ك_أنستابل` | `pyarrow.compute.bottom_k_unstable` | دالة |
 | `بيرو_بوفيرس` | `pyarrow.Array.buffers` | دالة |
-| `بيرو_بوفيرس_إلى_مصفوفة` | `pyarrow.interchange.from_dataframe.buffers_to_array` | دالة |
 | `بيرو_بوفيريد_إدخال_تدفق` | `pyarrow.BufferedInputStream` | دالة |
 | `بيرو_بوفيريد_إدخال_تدفق_ديتاتش` | `pyarrow.BufferedInputStream.detach` | دالة |
 | `بيرو_بوفيريد_مخرجات_تدفق` | `pyarrow.BufferedOutputStream` | دالة |
@@ -1699,7 +1697,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بيرو_بول_8_مصفوفة_من_تخزين` | `pyarrow.Bool8Array.from_storage` | دالة |
 | `بيرو_بول_8_مصفوفة_من_نمباي` | `pyarrow.Bool8Array.from_numpy` | دالة |
 | `بيرو_بول_8_نوع` | `pyarrow.Bool8Type` | دالة |
-| `بيرو_بول_عمود_إلى_مصفوفة` | `pyarrow.interchange.from_dataframe.bool_column_to_array` | دالة |
 | `بيرو_بيانات_نوع` | `pyarrow.DataType` | دالة |
 | `بيرو_بيانات_نوع_إكوالس` | `pyarrow.DataType.equals` | دالة |
 | `بيرو_بيانات_نوع_حقل` | `pyarrow.DataType.field` | دالة |
@@ -1879,7 +1876,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بيرو_حقل_حسب_اسم` | `pyarrow.Schema.field_by_name` | دالة |
 | `بيرو_حقل_فلاتين` | `pyarrow.Field.flatten` | دالة |
 | `بيرو_حقل_مع_بيانات_وصفية` | `pyarrow.Field.with_metadata` | دالة |
-| `بيرو_حلّل_تاريخ_ووقت_نسّق_نص` | `pyarrow.interchange.from_dataframe.parse_datetime_format_str` | دالة |
 | `بيرو_حلّل_خطأ` | `pyarrow.vendored.docscrape.ParseError` | دالة |
 | `بيرو_حلّل_خيارات_تحقق` | `pyarrow.csv.ParseOptions.validate` | دالة |
 | `بيرو_حوّل_إدخال_تدفق` | `pyarrow.TransformInputStream` | دالة |
@@ -1894,7 +1890,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بيرو_خادم_ميدليور_سيندينج_هيديرس` | `pyarrow.flight.ServerMiddleware.sending_headers` | دالة |
 | `بيرو_خادم_ميدليور_مصنع` | `pyarrow.flight.ServerMiddlewareFactory` | دالة |
 | `بيرو_خادم_ميدليور_مصنع_ابدأ_استدعِ` | `pyarrow.flight.ServerMiddlewareFactory.start_call` | دالة |
-| `بيرو_خريطة_تاريخ_نوع` | `pyarrow.interchange.from_dataframe.map_date_type` | دالة |
 | `بيرو_خريطة_قياسي` | `pyarrow.MapScalar` | دالة |
 | `بيرو_خريطة_قياسي_ك_بايثون` | `pyarrow.MapScalar.as_py` | دالة |
 | `بيرو_خريطة_قياسي_مفاتيح` | `pyarrow.MapScalar.keys` | دالة |
@@ -2226,7 +2221,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بيرو_عشري_مصفوفة` | `pyarrow.FloatArray` | دالة |
 | `بيرو_عشوائي` | `pyarrow.compute.random` | دالة |
 | `بيرو_عشوائي_خيارات` | `pyarrow.compute.RandomOptions` | دالة |
-| `بيرو_عمود_إلى_مصفوفة` | `pyarrow.interchange.from_dataframe.column_to_array` | دالة |
 | `بيرو_عمود_اسم_إدكس` | `pyarrow.parquet.ParquetReader.column_name_idx` | دالة |
 | `بيرو_عمود_بوفيرس` | `pyarrow.interchange.column.ColumnBuffers` | دالة |
 | `بيرو_عمود_فارغ_نوع` | `pyarrow.interchange.column.ColumnNullType` | دالة |
@@ -2254,7 +2248,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بيرو_غير_صالح_إصدار` | `pyarrow.vendored.version.InvalidVersion` | دالة |
 | `بيرو_غير_صالح_صف` | `pyarrow.csv.InvalidRow` | دالة |
 | `بيرو_فئوي_ديسكريبتين` | `pyarrow.interchange.column.CategoricalDescription` | دالة |
-| `بيرو_فئوي_عمود_إلى_ديكتيناري` | `pyarrow.interchange.from_dataframe.categorical_column_to_dictionary` | دالة |
 | `بيرو_فارغ_جدول` | `pyarrow.Schema.empty_table` | دالة |
 | `بيرو_فارغ_خيارات` | `pyarrow.compute.NullOptions` | دالة |
 | `بيرو_فارغ_قياسي` | `pyarrow.NullScalar` | دالة |
@@ -2262,8 +2255,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بيرو_فارغ_مصفوفة` | `pyarrow.NullArray` | دالة |
 | `بيرو_فارينس` | `pyarrow.compute.variance` | دالة |
 | `بيرو_فارينس_خيارات` | `pyarrow.compute.VarianceOptions` | دالة |
-| `بيرو_فاليديتي_مخزن_مؤقت_من_ماسك` | `pyarrow.interchange.from_dataframe.validity_buffer_from_mask` | دالة |
-| `بيرو_فاليديتي_مخزن_مؤقت_نان_سينتينيل` | `pyarrow.interchange.from_dataframe.validity_buffer_nan_sentinel` | دالة |
 | `بيرو_فراجمينت` | `pyarrow.dataset.Fragment` | دالة |
 | `بيرو_فراجمينت_إلى_باتتشيس` | `pyarrow.dataset.Fragment.to_batches` | دالة |
 | `بيرو_فراجمينت_إلى_جدول` | `pyarrow.dataset.Fragment.to_table` | دالة |
@@ -5004,7 +4995,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_أفيرلاب_قطعة` | `dask.dataframe.rolling.overlap_chunk` | دالة |
 | `داسك_أكومولات` | `dask.bag.Bag.accumulate` | دالة |
 | `داسك_أكومولات_بارت` | `dask.bag.core.accumulate_part` | دالة |
-| `داسك_ألد_إلى_جديد` | `dask.array.rechunk.old_to_new` | دالة |
 | `داسك_أليجنيد_كورسين_تشونكس` | `dask.array.routines.aligned_coarsen_chunks` | دالة |
 | `داسك_أنباك` | `dask.dataframe.dask_expr.io.FragmentWrapper.unpack` | دالة |
 | `داسك_أنباك_سينجليتون` | `dask.array.core.unpack_singleton` | دالة |
@@ -5075,7 +5065,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_إسباس` | `dask.dataframe.dask_expr.StringAccessor.isspace` | دالة |
 | `داسك_إستاسك` | `dask.istask` | دالة |
 | `داسك_إستيتل` | `dask.dataframe.dask_expr.StringAccessor.istitle` | دالة |
-| `داسك_إستيمات_رسم_بياني_حجم` | `dask.array.rechunk.estimate_graph_size` | دالة |
 | `داسك_إستيمات_عدّ` | `dask.dataframe.hyperloglog.estimate_count` | دالة |
 | `داسك_إسداج` | `dask.core.isdag` | دالة |
 | `داسك_إسديجيت` | `dask.dataframe.dask_expr.StringAccessor.isdigit` | دالة |
@@ -5187,7 +5176,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_إكسباند_باد_قيمة` | `dask.array.creation.expand_pad_value` | دالة |
 | `داسك_إكسباند_بيئة_فاريبليس` | `dask.config.expand_environment_variables` | دالة |
 | `داسك_إكسباند_ديمس` | `dask.array.expand_dims` | دالة |
-| `داسك_إكسباند_صف_ثابت` | `dask.array.reshape.expand_tuple` | دالة |
 | `داسك_إكسباندير` | `dask.array.slicing.expander` | دالة |
 | `داسك_إكستراكتال` | `dask.dataframe.dask_expr.StringAccessor.extractall` | دالة |
 | `داسك_إكسيكوت_رسم_بياني` | `dask.core.execute_graph` | دالة |
@@ -5208,7 +5196,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_إلى_داسك_مصفوفة` | `dask.dataframe.api.FrameBase.to_dask_array` | دالة |
 | `داسك_إلى_سفج` | `dask.array.Array.to_svg` | دالة |
 | `داسك_إلى_قاموس` | `dask.blockwise.HighLevelGraph.to_dict` | دالة |
-| `داسك_إلى_مهمة_داسك` | `dask.delayed.to_task_dask` | دالة |
 | `داسك_إلى_نبي_ستاك` | `dask.array.to_npy_stack` | دالة |
 | `داسك_إلى_نمباي_توجيه_من_نمباي` | `dask.array.backends.to_numpy_dispatch_from_numpy` | دالة |
 | `داسك_إلى_نوميريك_أبيراتين` | `dask.dataframe.dask_expr.ToNumeric.operation` | دالة |
@@ -5221,7 +5208,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_إمولات` | `dask.dataframe.api.emulate` | دالة |
 | `داسك_إنتيجيرس` | `dask.array.random.Generator.integers` | دالة |
 | `داسك_إنتيربريت_قيمة` | `dask.config.interpret_value` | دالة |
-| `داسك_إنتيرسيكت_تشونكس` | `dask.array.rechunk.intersect_chunks` | دالة |
 | `داسك_إنتيرليف_نون` | `dask.array.core.interleave_none` | دالة |
 | `داسك_إندسوث` | `dask.dataframe.dask_expr.StringAccessor.endswith` | دالة |
 | `داسك_إنديسيس` | `dask.array.indices` | دالة |
@@ -5244,9 +5230,7 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_إي` | `dask.array.eye` | دالة |
 | `داسك_إينسوم` | `dask.array.einsum` | دالة |
 | `داسك_ابحث` | `dask.dataframe.dask_expr.StringAccessor.find` | دالة |
-| `داسك_ابحث_سبليت_ريتشونك` | `dask.array.rechunk.find_split_rechunk` | دالة |
 | `داسك_ابحث_عمليات` | `dask.Expr.find_operations` | دالة |
-| `داسك_ابحث_ميرج_ريتشونك` | `dask.array.rechunk.find_merge_rechunk` | دالة |
 | `داسك_ابدأ_حالة_من_داسك` | `dask.local.start_state_from_dask` | دالة |
 | `داسك_احذف_أنوسيد_كاتيجوريس` | `dask.dataframe.dask_expr.CategoricalAccessor.remove_unused_categories` | دالة |
 | `داسك_احذف_كاتيجوريس` | `dask.dataframe.dask_expr.CategoricalAccessor.remove_categories` | دالة |
@@ -5317,7 +5301,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_ارسم_ذاكرة_مؤقتة` | `dask.diagnostics.profile_visualize.plot_cache` | دالة |
 | `داسك_ارسم_ريساورسيس` | `dask.diagnostics.profile_visualize.plot_resources` | دالة |
 | `داسك_ارسم_سيزيس` | `dask.array.svg.draw_sizes` | دالة |
-| `داسك_استدعِ_دالة` | `dask.delayed.call_function` | دالة |
 | `داسك_استعلام_أبيراتين` | `dask.dataframe.dask_expr.Query.operation` | دالة |
 | `داسك_اسم_مستعار` | `dask.task_spec.Alias` | دالة |
 | `داسك_اسم_مستعار_انسخ` | `dask.task_spec.Alias.copy` | دالة |
@@ -5339,7 +5322,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_افتح_هيد` | `dask.bag.avro.open_head` | دالة |
 | `داسك_افتراضي` | `dask.optimization.Default` | دالة |
 | `داسك_افتراضي_إنيتيليزير` | `dask.multiprocessing.default_initializer` | دالة |
-| `داسك_افتراضي_احصل` | `dask.delayed.DEFAULT_GET` | دالة |
 | `داسك_افتراضي_احصل_معرّف` | `dask.local.default_get_id` | دالة |
 | `داسك_افتراضي_باك_استثناء` | `dask.local.default_pack_exception` | دالة |
 | `داسك_افتراضي_بلوكسيز` | `dask.dataframe.io.parquet.arrow.Engine.default_blocksize` | دالة |
@@ -5460,14 +5442,12 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_بروفيلير` | `dask.diagnostics.Profiler` | دالة |
 | `داسك_بروفيلير_امسح` | `dask.diagnostics.Profiler.clear` | دالة |
 | `داسك_بروفيلير_فيسوليز` | `dask.diagnostics.Profiler.visualize` | دالة |
-| `داسك_بروهيبيت_ريس` | `dask.delayed.ProhibitReuse` | دالة |
 | `داسك_بريردير_ترافيرسال` | `dask.core.preorder_traversal` | دالة |
 | `داسك_بريفيكسسكان_بليلوتش` | `dask.array.reductions.prefixscan_blelloch` | دالة |
 | `داسك_بسيدوراندوم` | `dask.utils.pseudorandom` | دالة |
 | `داسك_بسيط_احصل` | `dask.base.simple_get` | دالة |
 | `داسك_بسيط_سيزيف` | `dask.sizeof.SimpleSizeof` | دالة |
 | `داسك_بسّط_أنس` | `dask.Expr.simplify_once` | دالة |
-| `داسك_بلان_ريتشونك` | `dask.array.rechunk.plan_rechunk` | دالة |
 | `داسك_بلاين_عمود_بروجيكتين` | `dask.dataframe.tseries.resample.plain_column_projection` | دالة |
 | `داسك_بلوك` | `dask.bag.Bag.pluck` | دالة |
 | `داسك_بلوكديمس_من_بلوكشاب` | `dask.array.core.blockdims_from_blockshape` | دالة |
@@ -5597,7 +5577,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_تجزئة_مخزن_مؤقت` | `dask.hashing.hash_buffer` | دالة |
 | `داسك_تجزئة_مخزن_مؤقت_هيكس` | `dask.hashing.hash_buffer_hex` | دالة |
 | `داسك_تحقق` | `dask.blockwise.HighLevelGraph.validate` | دالة |
-| `داسك_تحقق_محور` | `dask.array.rechunk.validate_axis` | دالة |
 | `داسك_تحقق_مفتاح` | `dask.core.validate_key` | دالة |
 | `داسك_ترافيرسير` | `dask.rewrite.Traverser` | دالة |
 | `داسك_ترافيرسير_انسخ` | `dask.rewrite.Traverser.copy` | دالة |
@@ -5760,7 +5739,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_جدول_بيانات_نواة_توتال_ميم_أساج` | `dask.dataframe.core.total_mem_usage` | دالة |
 | `داسك_جدول_بيانات_نواة_طبّق_و_إنفورس` | `dask.dataframe.core.apply_and_enforce` | دالة |
 | `داسك_جديد_بلوكديم` | `dask.array.slicing.new_blockdim` | دالة |
-| `داسك_جديد_دا_أبجيكت` | `dask.array.blockwise.new_da_object` | دالة |
 | `داسك_جديد_مجموعة` | `dask.dataframe.api.new_collection` | دالة |
 | `داسك_جرادينت` | `dask.array.gradient` | دالة |
 | `داسك_جرافيز_إلى_ملف` | `dask.dot.graphviz_to_file` | دالة |
@@ -5916,23 +5894,8 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_ديف_بيفور` | `dask.dataframe.dask_expr.Diff.before` | دالة |
 | `داسك_ديف_دالة` | `dask.dataframe.dask_expr.Diff.func` | دالة |
 | `داسك_ديفمود` | `dask.array.divmod` | دالة |
-| `داسك_ديفيد_إلى_عرض` | `dask.array.rechunk.divide_to_width` | دالة |
 | `داسك_ديك` | `dask.utils_test.dec` | دالة |
 | `داسك_ديكتيتيمس` | `dask.bag.core.dictitems` | دالة |
-| `داسك_ديلاييد` | `dask.delayed.Delayed` | دالة |
-| `داسك_ديلاييد_أبتيميز` | `dask.delayed.optimize` | دالة |
-| `داسك_ديلاييد_أتر` | `dask.delayed.DelayedAttr` | دالة |
-| `داسك_ديلاييد_أتر_داسك` | `dask.delayed.DelayedAttr.dask` | دالة |
-| `داسك_ديلاييد_أنباك_كوليكتينس` | `dask.delayed.unpack_collections` | دالة |
-| `داسك_ديلاييد_أنزيب` | `dask.delayed.unzip` | دالة |
-| `داسك_ديلاييد_توكينيز` | `dask.delayed.tokenize` | دالة |
-| `داسك_ديلاييد_داسك` | `dask.delayed.Delayed.dask` | دالة |
-| `داسك_ديلاييد_طبّق` | `dask.delayed.apply` | دالة |
-| `داسك_ديلاييد_فيناليز` | `dask.delayed.finalize` | دالة |
-| `داسك_ديلاييد_فيناليز_احسب` | `dask.delayed.FinalizeCompute` | دالة |
-| `داسك_ديلاييد_ليف` | `dask.delayed.DelayedLeaf` | دالة |
-| `داسك_ديلاييد_ليف_داسك` | `dask.delayed.DelayedLeaf.dask` | دالة |
-| `داسك_ديلاييد_مفتاح` | `dask.delayed.Delayed.key` | دالة |
 | `داسك_ديمس` | `dask.blockwise.Blockwise.dims` | دالة |
 | `داسك_ذاكرة_أساج_إطار` | `dask.dataframe.dask_expr.MemoryUsageFrame` | دالة |
 | `داسك_ذاكرة_أساج_إطار_ريدوكتين_كومبين` | `dask.dataframe.dask_expr.MemoryUsageFrame.reduction_combine` | دالة |
@@ -6020,9 +5983,7 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_ريساورس_بيانات` | `dask.diagnostics.profile.ResourceData` | دالة |
 | `داسك_ريسيت_فهرس` | `dask.dataframe.api.FrameBase.reset_index` | دالة |
 | `داسك_ريشاب_بلوكوس` | `dask.array.reshape_blockwise` | دالة |
-| `داسك_ريشاب_ريتشونك` | `dask.array.reshape.reshape_rechunk` | دالة |
 | `داسك_ريشابيليست` | `dask.core.reshapelist` | دالة |
-| `داسك_ريغت` | `dask.delayed.right` | دالة |
 | `داسك_ريف` | `dask.blockwise.GraphNode.ref` | دالة |
 | `داسك_ريفريش` | `dask.config.refresh` | دالة |
 | `داسك_ريفليكت` | `dask.array.overlap.reflect` | دالة |
@@ -6357,7 +6318,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_فهرس_متغير` | `dask.dataframe.Index.var` | دالة |
 | `داسك_فهرس_مين` | `dask.dataframe.Index.mean` | دالة |
 | `داسك_فوس_خطي` | `dask.optimization.fuse_linear` | دالة |
-| `داسك_فوس_خطي_مهمة_مواصفة` | `dask.delayed.fuse_linear_task_spec` | دالة |
 | `داسك_فوس_روتس` | `dask.blockwise.fuse_roots` | دالة |
 | `داسك_فوس_سليس` | `dask.array.core.fuse_slice` | دالة |
 | `داسك_فوسيد_إدخال_إخراج` | `dask.dataframe.dask_expr.io.FusedIO` | دالة |
@@ -6486,13 +6446,11 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_كومبريسين_مصفوفة` | `dask.array.linalg.compression_matrix` | دالة |
 | `داسك_كومبونينتس` | `dask.dataframe.dask_expr.DatetimeAccessor.components` | دالة |
 | `داسك_كومبينيد_مخرجات` | `dask.dataframe.rolling.CombinedOutput` | دالة |
-| `داسك_كومديمس_تسمية` | `dask.array.rechunk.cumdims_label` | دالة |
 | `داسك_كومريدوكتين` | `dask.array.overlap.cumreduction` | دالة |
 | `داسك_كومسوم_أجريجات` | `dask.dataframe.methods.cumsum_aggregate` | دالة |
 | `داسك_كومكاونت` | `dask.dataframe.api.GroupBy.cumcount` | دالة |
 | `داسك_كومين_أجريجات` | `dask.dataframe.methods.cummin_aggregate` | دالة |
 | `داسك_كونتاينس` | `dask.dataframe.dask_expr.StringAccessor.contains` | دالة |
-| `داسك_كونتراكت_صف_ثابت` | `dask.array.reshape.contract_tuple` | دالة |
 | `داسك_كونج` | `dask.array.Array.conj` | دالة |
 | `داسك_كونستانت` | `dask.array.overlap.constant` | دالة |
 | `داسك_كونكات_باندا` | `dask.dataframe.backends.concat_pandas` | دالة |
@@ -6545,9 +6503,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_ما_فارغ_ليك` | `dask.array.ma.empty_like` | دالة |
 | `داسك_ما_وهير` | `dask.array.ma.where` | دالة |
 | `داسك_ماتمول` | `dask.array.matmul` | دالة |
-| `داسك_ماتيريليزيد_لايير` | `dask.delayed.MaterializedLayer` | دالة |
-| `داسك_ماتيريليزيد_لايير_احصل_مخرجات_مفاتيح` | `dask.delayed.MaterializedLayer.get_output_keys` | دالة |
-| `داسك_ماتيريليزيد_لايير_هل_ماتيريليزيد` | `dask.delayed.MaterializedLayer.is_materialized` | دالة |
 | `داسك_مايب_بلوراليز` | `dask.utils.maybe_pluralize` | دالة |
 | `داسك_مايب_بوفيريد_بارتد` | `dask.dataframe.shuffle.maybe_buffered_partd` | دالة |
 | `داسك_مايب_وراب_باندا` | `dask.dataframe.accessor.maybe_wrap_pandas` | دالة |
@@ -6627,7 +6582,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_مدرج_تكراري_2_د` | `dask.array.histogram2d` | دالة |
 | `داسك_مرشّح_أبيراتين` | `dask.dataframe.dask_expr.io.Filter.operation` | دالة |
 | `داسك_مشترك_بلوكديم` | `dask.array.core.common_blockdim` | دالة |
-| `داسك_مشغّل_طريقة_خليط` | `dask.delayed.OperatorMethodMixin` | دالة |
 | `داسك_مصفوفة_أبتيميز` | `dask.array.optimize` | دالة |
 | `داسك_مصفوفة_أدرج` | `dask.array.insert` | دالة |
 | `داسك_مصفوفة_أدنى_2` | `dask.array.min` | دالة |
@@ -6773,7 +6727,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_معلومات` | `dask.dataframe.DataFrame.info` | دالة |
 | `داسك_مفاتيح` | `dask.blockwise.HighLevelGraph.keys` | دالة |
 | `داسك_مفاتيح_في_تاسكس` | `dask.blockwise.keys_in_tasks` | دالة |
-| `داسك_مفرد_مفتاح` | `dask.delayed.single_key` | دالة |
 | `داسك_مقنّع_إكوال` | `dask.array.ma.masked_equal` | دالة |
 | `داسك_مقنّع_إنسيد` | `dask.array.ma.masked_inside` | دالة |
 | `داسك_مقنّع_اوتسيد` | `dask.array.ma.masked_outside` | دالة |
@@ -6828,12 +6781,8 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_ميتا_من_مصفوفة` | `dask.array.core.meta_from_array` | دالة |
 | `داسك_ميتا_نونيمبتي_أبجيكت` | `dask.dataframe.backends.meta_nonempty_object` | دالة |
 | `داسك_ميتا_نونيمبتي_جدول_بيانات` | `dask.dataframe.backends.meta_nonempty_dataframe` | دالة |
-| `داسك_ميثودكالير` | `dask.delayed.methodcaller` | دالة |
-| `داسك_ميثودكالير_دالة` | `dask.delayed.methodcaller.func` | دالة |
 | `داسك_ميرج_أسوف_باديد` | `dask.dataframe.multi.merge_asof_padded` | دالة |
 | `داسك_ميرج_أنيكو_بارتيتين_تعيين_أعمدة_من_شوفل` | `dask.dataframe.dask_expr.Merge.unique_partition_mapping_columns_from_shuffle` | دالة |
-| `داسك_ميرج_إلى_عدد` | `dask.array.rechunk.merge_to_number` | دالة |
-| `داسك_ميرج_بيرسينتيليس` | `dask.array.percentile.merge_percentiles` | دالة |
 | `داسك_ميرج_ديستينكت` | `dask.bag.core.merge_distinct` | دالة |
 | `داسك_ميرج_فريكوينسيس` | `dask.bag.core.merge_frequencies` | دالة |
 | `داسك_ميرج_قطعة` | `dask.dataframe.multi.merge_chunk` | دالة |
@@ -6879,9 +6828,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_نديبيندينسيس` | `dask.order.ndependencies` | دالة |
 | `داسك_نديمليست` | `dask.utils.ndimlist` | دالة |
 | `داسك_نسّق_بايتات` | `dask.utils.format_bytes` | دالة |
-| `داسك_نسّق_بلان` | `dask.array.rechunk.format_plan` | دالة |
-| `داسك_نسّق_بلوكس` | `dask.array.rechunk.format_blocks` | دالة |
-| `داسك_نسّق_تشونكس` | `dask.array.rechunk.format_chunks` | دالة |
 | `داسك_نسّق_وقت_أجو` | `dask.utils.format_time_ago` | دالة |
 | `داسك_نص_بلوكس_إلى_باندا` | `dask.dataframe.io.csv.text_blocks_to_pandas` | دالة |
 | `داسك_نص_فك_الترميز` | `dask.bag.text.decode` | دالة |
@@ -15710,7 +15656,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_جبري_كونيكتيفيتي` | `networkx.algebraic_connectivity` | دالة |
 | `نيتورككس_جديد_حافة_مفتاح` | `networkx.MultiGraph.new_edge_key` | دالة |
 | `نيتورككس_جذر_إلى_ليف_باثس` | `networkx.algorithms.dag.root_to_leaf_paths` | دالة |
-| `نيتورككس_جذر_تريس` | `networkx.algorithms.isomorphism.tree_isomorphism.root_trees` | دالة |
 | `نيتورككس_جرافس_إكوال` | `networkx.utils.graphs_equal` | دالة |
 | `نيتورككس_جريدي_برانتشينج` | `networkx.algorithms.tree.greedy_branching` | دالة |
 | `نيتورككس_جريدي_تسب` | `networkx.algorithms.approximation.greedy_tsp` | دالة |
