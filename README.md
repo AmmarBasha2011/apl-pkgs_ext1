@@ -1024,7 +1024,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `بوتوكور_كريدينتيل_محلّل_أسماء_احصل_مزوّد` | `botocore.credentials.CredentialResolver.get_provider` | دالة |
 | `بوتوكور_كريدينتيل_مزوّد` | `botocore.credentials.CredentialProvider` | دالة |
 | `بوتوكور_كريدينتيل_مزوّد_حمّل` | `botocore.credentials.CredentialProvider.load` | دالة |
-| `بوتوكور_كسفورم_اسم` | `botocore.xform_name` | دالة |
 | `بوتوكور_كلاود_فرونت_سيجنير` | `botocore.signers.CloudFrontSigner` | دالة |
 | `بوتوكور_كلاود_فرونت_سيجنير_ولّد_بريسيجنيد_رابط` | `botocore.signers.CloudFrontSigner.generate_presigned_url` | دالة |
 | `بوتوكور_كلوسيد_مجمّع_خطأ` | `botocore.vendored.requests.packages.urllib3.exceptions.ClosedPoolError` | دالة |
@@ -5684,7 +5683,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_توكينيز_ريجيستير_باندا` | `dask.tokenize.register_pandas` | دالة |
 | `داسك_توكينيز_ريجيستير_بيرو` | `dask.tokenize.register_pyarrow` | دالة |
 | `داسك_توكينيز_ريجيستير_نمباي` | `dask.tokenize.register_numpy` | دالة |
-| `داسك_توكينيز_ريجيستير_نومبا` | `dask.tokenize.register_numba` | دالة |
 | `داسك_توكينيزاتين_خطأ` | `dask.base.TokenizationError` | دالة |
 | `داسك_توليست` | `dask.dataframe.dispatch.tolist` | دالة |
 | `داسك_توليست_نمباي_أو_باندا` | `dask.dataframe.backends.tolist_numpy_or_pandas` | دالة |
@@ -5700,7 +5698,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_تيل` | `dask.array.tile` | دالة |
 | `داسك_تيميتز` | `dask.dataframe.dask_expr.DatetimeAccessor.timetz` | دالة |
 | `داسك_تينسوردوت` | `dask.array.tensordot` | دالة |
-| `داسك_ثريديد_باك_استثناء` | `dask.threaded.pack_exception` | دالة |
 | `داسك_جدول_بيانات_أجريجاتين` | `dask.dataframe.Aggregation` | دالة |
 | `داسك_جدول_بيانات_أسيرت_إق` | `dask.dataframe.assert_eq` | دالة |
 | `داسك_جدول_بيانات_إدخال_إخراج_كسف_تلقائي_بلوكسيز_2` | `dask.dataframe.io.csv.auto_blocksize` | دالة |
@@ -5863,8 +5860,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_دايوفيير` | `dask.dataframe.dask_expr.DatetimeAccessor.dayofyear` | دالة |
 | `داسك_دستاك` | `dask.array.dstack` | دالة |
 | `داسك_دوال_من` | `dask.optimization.functions_of` | دالة |
-| `داسك_دوت_إلى_جرافيز` | `dask.dot.to_graphviz` | دالة |
-| `داسك_دوت_اسم` | `dask.dot.name` | دالة |
 | `داسك_دوت_رسم_بياني` | `dask.dot.dot_graph` | دالة |
 | `داسك_دوتماني` | `dask.array.core.dotmany` | دالة |
 | `داسك_دونت_أبتيميز` | `dask.base.dont_optimize` | دالة |
@@ -6758,7 +6753,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_مودف` | `dask.array.modf` | دالة |
 | `داسك_موفيكسيس` | `dask.array.moveaxis` | دالة |
 | `داسك_مولتيبروسيسينج_احصل` | `dask.multiprocessing.get` | دالة |
-| `داسك_مولتيبروسيسينج_باك_استثناء` | `dask.multiprocessing.pack_exception` | دالة |
 | `داسك_مولتيبروسيسينج_بعيد_استثناء_2` | `dask.multiprocessing.RemoteException` | دالة |
 | `داسك_مولتيبروسيسينج_بعيد_استثناء_3` | `dask.multiprocessing.remote_exception` | دالة |
 | `داسك_مولتيبروسيسينج_ريرايس` | `dask.multiprocessing.reraise` | دالة |
@@ -6943,7 +6937,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `داسك_هيغ_مستوى_رسم_بياني_قيم` | `dask.blockwise.HighLevelGraph.values` | دالة |
 | `داسك_هيغ_مستوى_رسم_بياني_كول` | `dask.blockwise.HighLevelGraph.cull` | دالة |
 | `داسك_هيغ_مستوى_رسم_بياني_ميرج` | `dask.blockwise.HighLevelGraph.merge` | دالة |
-| `داسك_هيغليفيلجراف_إلى_جرافيز` | `dask.highlevelgraph.to_graphviz` | دالة |
 | `داسك_و` | `dask.dataframe.dask_expr.io.And` | دالة |
 | `داسك_و_أبيراتين` | `dask.dataframe.dask_expr.io.And.operation` | دالة |
 | `داسك_واجهة_إليموس` | `dask.dataframe.api.elemwise` | دالة |
