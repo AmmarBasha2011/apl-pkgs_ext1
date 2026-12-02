@@ -4087,7 +4087,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `جيفينت_احذف_سباون_كالباك` | `gevent.Greenlet.remove_spawn_callback` | دالة |
 | `جيفينت_احذف_عنصر` | `gevent.monkey.remove_item` | دالة |
 | `جيفينت_احصل_أريجينال` | `gevent.monkey.get_original` | دالة |
-| `جيفينت_احصل_أنفيريفيد_تشاين` | `gevent.ssl.SSLSocket.get_unverified_chain` | دالة |
 | `جيفينت_احصل_إنهيريتابل` | `gevent.server.GeventSocket.get_inheritable` | دالة |
 | `جيفينت_احصل_افتح_فيليس` | `gevent.testing.openfiles.get_open_files` | دالة |
 | `جيفينت_احصل_بايثون_إصدار` | `gevent.testing.sysinfo.get_python_version` | دالة |
@@ -4096,7 +4095,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `جيفينت_احصل_خطأ` | `gevent.testing.testcase.TestCase.get_error` | دالة |
 | `جيفينت_احصل_سوتتش_إكسبيكتيد` | `gevent.testing.patched_tests_setup.get_switch_expected` | دالة |
 | `جيفينت_احصل_عدد_افتح_فيليس` | `gevent.testing.openfiles.get_number_open_files` | دالة |
-| `جيفينت_احصل_فيريفيد_تشاين` | `gevent.ssl.SSLSocket.get_verified_chain` | دالة |
 | `جيفينت_احصل_فيلينو` | `gevent.select.get_fileno` | دالة |
 | `جيفينت_احصل_قناة_بيندينج` | `gevent.ssl.SSLSocket.get_channel_binding` | دالة |
 | `جيفينت_احصل_كل_ريساورسيس` | `gevent.testing.resources.get_ALL_RESOURCES` | دالة |
@@ -15227,7 +15225,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_أفيراج_نيغبور_ديجري` | `networkx.average_neighbor_degree` | دالة |
 | `نيتورككس_أفيرال_ريسيبروسيتي` | `networkx.overall_reciprocity` | دالة |
 | `نيتورككس_أفيرلاب_وغتيد_بروجيكتيد_رسم_بياني` | `networkx.algorithms.bipartite.overlap_weighted_projected_graph` | دالة |
-| `نيتورككس_أفيرلابينج_مودولاريتي` | `networkx.algorithms.community.overlapping_modularity` | دالة |
 | `نيتورككس_أقصى_فلو_أدنى_كوست` | `networkx.max_flow_min_cost` | دالة |
 | `نيتورككس_أقصى_كليكو` | `networkx.algorithms.approximation.max_clique` | دالة |
 | `نيتورككس_أقصى_وزن_كليكو_2` | `networkx.max_weight_clique` | دالة |
@@ -15239,7 +15236,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_أمبيجواوس_سولوتين` | `networkx.AmbiguousSolution` | دالة |
 | `نيتورككس_أميجا` | `networkx.omega` | دالة |
 | `نيتورككس_أناليز_سوبجراف_سيميتري` | `networkx.algorithms.isomorphism.ISMAGS.analyze_subgraph_symmetry` | دالة |
-| `نيتورككس_أنتيتشاين_عرض` | `networkx.algorithms.dag.antichain_width` | دالة |
 | `نيتورككس_أنتيتشاينس` | `networkx.antichains` | دالة |
 | `نيتورككس_أنسيستورس` | `networkx.ancestors` | دالة |
 | `نيتورككس_أنشئ_أليجنيد_بارتيتينس` | `networkx.algorithms.isomorphism.ISMAGS.create_aligned_partitions` | دالة |
@@ -15527,7 +15523,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_بلانار_إمبيدينج_هل_ديريكتيد` | `networkx.PlanarEmbedding.is_directed` | دالة |
 | `نيتورككس_بلانار_تخطيط` | `networkx.planar_layout` | دالة |
 | `نيتورككس_بلانتيد_بارتيتين_رسم_بياني` | `networkx.planted_partition_graph` | دالة |
-| `نيتورككس_بوتيرفليس` | `networkx.algorithms.bipartite.butterflies` | دالة |
 | `نيتورككس_بورلاو_تسلسل` | `networkx.utils.powerlaw_sequence` | دالة |
 | `نيتورككس_بورلاو_كلوستير_رسم_بياني` | `networkx.powerlaw_cluster_graph` | دالة |
 | `نيتورككس_بوروفكا_مست_إدجيس` | `networkx.algorithms.tree.mst.boruvka_mst_edges` | دالة |
@@ -15552,7 +15547,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_بيبارتيت_كلوستيرينج` | `networkx.algorithms.bipartite.clustering` | دالة |
 | `نيتورككس_بيبارتيت_كلوسينيس_سينتراليتي` | `networkx.algorithms.bipartite.closeness_centrality` | دالة |
 | `نيتورككس_بيبارتيت_كونفيجوراتين_نموذج` | `networkx.algorithms.bipartite.configuration_model` | دالة |
-| `نيتورككس_بيبارتيت_مودولاريتي` | `networkx.algorithms.bipartite.modularity` | دالة |
 | `نيتورككس_بيبارتيت_هافيل_هاكيمي_رسم_بياني` | `networkx.algorithms.bipartite.havel_hakimi_graph` | دالة |
 | `نيتورككس_بيبارتيت_ولّد_إدجيليست` | `networkx.algorithms.bipartite.generate_edgelist` | دالة |
 | `نيتورككس_بيتوينيس_تسلسل` | `networkx.algorithms.threshold.betweenness_sequence` | دالة |
@@ -15996,7 +15990,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_شجرة_رسم_بياني` | `networkx.tree_graph` | دالة |
 | `نيتورككس_شجرة_سينتير` | `networkx.algorithms.tree.center` | دالة |
 | `نيتورككس_شجرة_كل_بايرس_لوست_مشترك_أنسيستور` | `networkx.tree_all_pairs_lowest_common_ancestor` | دالة |
-| `نيتورككس_شريخاند_رسم_بياني` | `networkx.shrikhande_graph` | دالة |
 | `نيتورككس_شورتيست_أوجمينتينج_مسار` | `networkx.algorithms.flow.shortest_augmenting_path` | دالة |
 | `نيتورككس_شورتيست_أوجمينتينج_مسار_تنفيذ` | `networkx.algorithms.flow.shortestaugmentingpath.shortest_augmenting_path_impl` | دالة |
 | `نيتورككس_شورتيست_بسيط_باثس` | `networkx.shortest_simple_paths` | دالة |
@@ -16048,7 +16041,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_عشوائي_سبانينج_شجرة` | `networkx.random_spanning_tree` | دالة |
 | `نيتورككس_عشوائي_شيل_رسم_بياني` | `networkx.random_shell_graph` | دالة |
 | `نيتورككس_عشوائي_ك_اوت_رسم_بياني` | `networkx.random_k_out_graph` | دالة |
-| `نيتورككس_عشوائي_ك_ليفت` | `networkx.random_k_lift` | دالة |
 | `نيتورككس_عشوائي_كلوستيريد_رسم_بياني` | `networkx.random_clustered_graph` | دالة |
 | `نيتورككس_عشوائي_كوجراف` | `networkx.random_cograph` | دالة |
 | `نيتورككس_عشوائي_كيرنيل_رسم_بياني` | `networkx.random_kernel_graph` | دالة |
@@ -16059,7 +16051,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_عشوائي_مرجع` | `networkx.random_reference` | دالة |
 | `نيتورككس_عشوائي_نص` | `networkx.algorithms.tree.branchings.random_string` | دالة |
 | `نيتورككس_عشوائي_وغتيد_سامبل` | `networkx.utils.random_weighted_sample` | دالة |
-| `نيتورككس_عشوائي_ولك` | `networkx.random_walk` | دالة |
 | `نيتورككس_عقدة_أتر_قاموس_مصنع` | `networkx.Graph.node_attr_dict_factory` | دالة |
 | `نيتورككس_عقدة_إكسبانسين` | `networkx.node_expansion` | دالة |
 | `نيتورككس_عقدة_إلى_بارت_معرّف_قاموس` | `networkx.algorithms.isomorphism.ismags.node_to_part_ID_dict` | دالة |
@@ -16092,14 +16083,8 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_غير_راندومنيس` | `networkx.non_randomness` | دالة |
 | `نيتورككس_غير_نيغبورس` | `networkx.non_neighbors` | دالة |
 | `نيتورككس_ف_2_ب_إسومورفيسم` | `networkx.vf2pp_isomorphism` | دالة |
-| `نيتورككس_ف_2_ب_سوبجراف_إسومورفيسم` | `networkx.vf2pp_subgraph_isomorphism` | دالة |
-| `نيتورككس_ف_2_ب_سوبجراف_هل_إسومورفيك` | `networkx.vf2pp_subgraph_is_isomorphic` | دالة |
 | `نيتورككس_ف_2_ب_كل_إسومورفيسمس` | `networkx.vf2pp_all_isomorphisms` | دالة |
-| `نيتورككس_ف_2_ب_كل_سوبجراف_إسومورفيسمس` | `networkx.vf2pp_all_subgraph_isomorphisms` | دالة |
-| `نيتورككس_ف_2_ب_كل_مونومورفيسمس` | `networkx.vf2pp_all_monomorphisms` | دالة |
-| `نيتورككس_ف_2_ب_مونومورفيسم` | `networkx.vf2pp_monomorphism` | دالة |
 | `نيتورككس_ف_2_ب_هل_إسومورفيك` | `networkx.vf2pp_is_isomorphic` | دالة |
-| `نيتورككس_ف_2_ب_هل_مونومورفيك` | `networkx.vf2pp_is_monomorphic` | دالة |
 | `نيتورككس_فئوي_حافة_ماتتش` | `networkx.algorithms.isomorphism.categorical_edge_match` | دالة |
 | `نيتورككس_فئوي_مولتيدج_ماتتش` | `networkx.algorithms.isomorphism.categorical_multiedge_match` | دالة |
 | `نيتورككس_فارغ_رسم_بياني_2` | `networkx.empty_graph` | دالة |
@@ -16111,7 +16096,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_فاست_جنب_عشوائي_رسم_بياني` | `networkx.fast_gnp_random_graph` | دالة |
 | `نيتورككس_فاست_كاولد_ب_إسومورفيك` | `networkx.fast_could_be_isomorphic` | دالة |
 | `نيتورككس_فاستير_كاولد_ب_إسومورفيك` | `networkx.faster_could_be_isomorphic` | دالة |
-| `نيتورككس_فاسيس` | `networkx.PlanarEmbedding.faces` | دالة |
 | `نيتورككس_فانسي_أرو_مصنع` | `networkx.drawing.nx_pylab.FancyArrowFactory` | دالة |
 | `نيتورككس_فترة` | `networkx.algorithms.planarity.Interval` | دالة |
 | `نيتورككس_فترة_انسخ` | `networkx.algorithms.planarity.Interval.copy` | دالة |
@@ -16129,7 +16113,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_فلورينتين_فاميليس_رسم_بياني` | `networkx.florentine_families_graph` | دالة |
 | `نيتورككس_فلويد_ورشال` | `networkx.floyd_warshall` | دالة |
 | `نيتورككس_فلويد_ورشال_بريديسيسور_و_ديستانس` | `networkx.floyd_warshall_predecessor_and_distance` | دالة |
-| `نيتورككس_فلويد_ورشال_شجرة` | `networkx.floyd_warshall_tree` | دالة |
 | `نيتورككس_فلويد_ورشال_نمباي` | `networkx.floyd_warshall_numpy` | دالة |
 | `نيتورككس_فهرس_ساتيسفينج` | `networkx.algorithms.tournament.index_satisfying` | دالة |
 | `نيتورككس_فوتيرانك` | `networkx.voterank` | دالة |
@@ -16254,7 +16237,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_كونتراكتيد_عُقد` | `networkx.contracted_nodes` | دالة |
 | `نيتورككس_كوندوكتانس` | `networkx.conductance` | دالة |
 | `نيتورككس_كوندينساتين` | `networkx.condensation` | دالة |
-| `نيتورككس_كونستانت_بوتس_نموذج` | `networkx.algorithms.community.constant_potts_model` | دالة |
 | `نيتورككس_كونستروكت` | `networkx.algorithms.connectivity.EdgeComponentAuxGraph.construct` | دالة |
 | `نيتورككس_كونفليكت_باير` | `networkx.algorithms.planarity.ConflictPair` | دالة |
 | `نيتورككس_كونفليكتينج` | `networkx.algorithms.planarity.Interval.conflicting` | دالة |
@@ -16301,10 +16283,8 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_لوليبوب_رسم_بياني` | `networkx.lollipop_graph` | دالة |
 | `نيتورككس_لون` | `networkx.algorithms.bipartite.color` | دالة |
 | `نيتورككس_لون_ديجري_حسب_عقدة` | `networkx.algorithms.isomorphism.ismags.color_degree_by_node` | دالة |
-| `نيتورككس_لون_ديجري_حسب_عقدة_لا_متعدد` | `networkx.algorithms.isomorphism.ismags.color_degree_by_node_no_multi` | دالة |
 | `نيتورككس_ليدين_بارتيتينس` | `networkx.algorithms.community.leiden_partitions` | دالة |
 | `نيتورككس_ليدين_كومونيتيس` | `networkx.algorithms.community.leiden_communities` | دالة |
-| `نيتورككس_ليس_A_بارتيتين` | `networkx.algorithms.bipartite.community.NotAPartition` | دالة |
 | `نيتورككس_ليس_A_شجرة` | `networkx.NotATree` | دالة |
 | `نيتورككس_ليس_إمبليمينتيد_لأجل` | `networkx.utils.not_implemented_for` | دالة |
 | `نيتورككس_ليس_ميسيرابليس_رسم_بياني` | `networkx.les_miserables_graph` | دالة |
@@ -16317,8 +16297,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_مابيد_طابور_حدّث` | `networkx.utils.mapped_queue.MappedQueue.update` | دالة |
 | `نيتورككس_ماتتش` | `networkx.algorithms.isomorphism.isomorphvf2.GraphMatcher.match` | دالة |
 | `نيتورككس_ماتتشينج_قاموس_إلى_عيّن` | `networkx.algorithms.matching.matching_dict_to_set` | دالة |
-| `نيتورككس_ماجنيتيك_سبيكتروم` | `networkx.magnetic_spectrum` | دالة |
-| `نيتورككس_ماجنيتيك_لابلاسين_مصفوفة` | `networkx.magnetic_laplacian_matrix` | دالة |
 | `نيتورككس_مارجوليس_جابير_جاليل_رسم_بياني` | `networkx.margulis_gabber_galil_graph` | دالة |
 | `نيتورككس_ماكسيمال_إكستيندابيليتي` | `networkx.algorithms.bipartite.maximal_extendability` | دالة |
 | `نيتورككس_ماكسيمال_إنديبيندينت_عيّن` | `networkx.maximal_independent_set` | دالة |
@@ -16431,7 +16409,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_موف_واحد_عقدة` | `networkx.algorithms.approximation.traveling_salesman.move_one_node` | دالة |
 | `نيتورككس_موف_وتنيسيس` | `networkx.algorithms.coloring.equitable_coloring.move_witnesses` | دالة |
 | `نيتورككس_مولتيبارتيت_تخطيط` | `networkx.multipartite_layout` | دالة |
-| `نيتورككس_مونومورفيسمس_إتير` | `networkx.algorithms.isomorphism.ISMAGS.monomorphisms_iter` | دالة |
 | `نيتورككس_ميتا_حافة` | `networkx.algorithms.connectivity.edge_augmentation.MetaEdge` | دالة |
 | `نيتورككس_ميتريك_كلوسور` | `networkx.algorithms.approximation.metric_closure` | دالة |
 | `نيتورككس_ميسيلسكي_رسم_بياني` | `networkx.mycielski_graph` | دالة |
@@ -16535,7 +16512,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_هل_ك_حافة_كونيكتيد` | `networkx.is_k_edge_connected` | دالة |
 | `نيتورككس_هل_ك_ريجولار` | `networkx.is_k_regular` | دالة |
 | `نيتورككس_هل_كل_كونيكتيد` | `networkx.is_kl_connected` | دالة |
-| `نيتورككس_هل_كوفير` | `networkx.algorithms.community.is_cover` | دالة |
 | `نيتورككس_هل_كولورينج` | `networkx.algorithms.coloring.equitable_coloring.is_coloring` | دالة |
 | `نيتورككس_هل_كونيكتيد` | `networkx.is_connected` | دالة |
 | `نيتورككس_هل_كونيكتيد_دوميناتينج_عيّن` | `networkx.is_connected_dominating_set` | دالة |
@@ -16544,7 +16520,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `نيتورككس_هل_ماكسيمال_ماتتشينج` | `networkx.is_maximal_matching` | دالة |
 | `نيتورككس_هل_مسار` | `networkx.is_path` | دالة |
 | `نيتورككس_هل_مولتيجرافيكال` | `networkx.is_multigraphical` | دالة |
-| `نيتورككس_هل_مونومورفيك` | `networkx.algorithms.isomorphism.ISMAGS.is_monomorphic` | دالة |
 | `نيتورككس_هل_مينيمال_د_سيباراتور` | `networkx.is_minimal_d_separator` | دالة |
 | `نيتورككس_هل_نيجاتيفيلي_وغتيد` | `networkx.is_negatively_weighted` | دالة |
 | `نيتورككس_هل_وغتيد` | `networkx.is_weighted` | دالة |
