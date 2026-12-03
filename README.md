@@ -7047,7 +7047,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_أت` | `sklearn.externals.array_api_extra.at` | دالة |
 | `سكليرن_أت_أضف` | `sklearn.externals.array_api_extra.at.add` | دالة |
 | `سكليرن_أتاتش_أنيكو` | `sklearn.utils.multiclass.attach_unique` | دالة |
-| `سكليرن_أترس_قاموس` | `sklearn.base.AttrsDict` | دالة |
 | `سكليرن_أتليست_متعدد_الأبعاد` | `sklearn.externals.array_api_extra.atleast_nd` | دالة |
 | `سكليرن_أجلوميراتيف_كلوستيرينج` | `sklearn.cluster.AgglomerativeClustering` | دالة |
 | `سكليرن_أجلوميراتيف_كلوستيرينج_طابق` | `sklearn.cluster.AgglomerativeClustering.fit` | دالة |
@@ -7090,7 +7089,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_أرثوجونال_ماتتشينج_بورسوت_CV_طابق` | `sklearn.linear_model.OrthogonalMatchingPursuitCV.fit` | دالة |
 | `سكليرن_أرثوجونال_ماتتشينج_بورسوت_طابق` | `sklearn.linear_model.OrthogonalMatchingPursuit.fit` | دالة |
 | `سكليرن_أرج_كمين` | `sklearn.metrics.pairwise.ArgKmin` | دالة |
-| `سكليرن_أرجبارتيتين` | `sklearn.externals.array_api_extra.argpartition` | دالة |
 | `سكليرن_أردينال_مرمّز` | `sklearn.preprocessing.OrdinalEncoder` | دالة |
 | `سكليرن_أردينال_مرمّز_حوّل` | `sklearn.preprocessing.OrdinalEncoder.transform` | دالة |
 | `سكليرن_أردينال_مرمّز_طابق` | `sklearn.preprocessing.OrdinalEncoder.fit` | دالة |
@@ -7115,13 +7113,9 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_أساس_كروس_فاليداتور_سبليت` | `sklearn.model_selection.BaseCrossValidator.split` | دالة |
 | `سكليرن_أساس_مصنّف_وسوم` | `sklearn.base.ClassifierTags` | دالة |
 | `سكليرن_أساس_هدف_وسوم` | `sklearn.base.TargetTags` | دالة |
-| `سكليرن_أسيرت_أغلق` | `sklearn.externals.array_api_extra.testing.assert_close` | دالة |
-| `سكليرن_أسيرت_أغلق_نولب` | `sklearn.externals.array_api_extra.testing.assert_close_nulp` | دالة |
 | `سكليرن_أسيرت_ألكلوس` | `sklearn.utils.estimator_checks.assert_allclose` | دالة |
 | `سكليرن_أسيرت_ألكلوس_دينس_متناثر` | `sklearn.utils.estimator_checks.assert_allclose_dense_sparse` | دالة |
-| `سكليرن_أسيرت_إكوال` | `sklearn.externals.array_api_extra.testing.assert_equal` | دالة |
 | `سكليرن_أسيرت_كل_منتهٍ` | `sklearn.utils.assert_all_finite` | دالة |
-| `سكليرن_أسيرت_ليس` | `sklearn.externals.array_api_extra.testing.assert_less` | دالة |
 | `سكليرن_أضف_دومي_ميزة` | `sklearn.preprocessing.add_dummy_feature` | دالة |
 | `سكليرن_أضف_ذاتي_طلب` | `sklearn.calibration.MetadataRouter.add_self_request` | دالة |
 | `سكليرن_أعد_العينة` | `sklearn.utils.resample` | دالة |
@@ -7136,12 +7130,9 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_أقصى_أبس_سكالير_حوّل` | `sklearn.preprocessing.MaxAbsScaler.transform` | دالة |
 | `سكليرن_أقصى_أبس_سكالير_طابق` | `sklearn.preprocessing.MaxAbsScaler.fit` | دالة |
 | `سكليرن_أقصى_أبس_سكالير_معكوس_حوّل` | `sklearn.preprocessing.MaxAbsScaler.inverse_transform` | دالة |
-| `سكليرن_أقصى_بروباجاتين_ديبث` | `sklearn.callback.AutoPropagatedCallback.max_propagation_depth` | دالة |
 | `سكليرن_أقصى_خطأ` | `sklearn.metrics.max_error` | دالة |
 | `سكليرن_أكوراسي_درجة` | `sklearn.metrics.accuracy_score` | دالة |
-| `سكليرن_أنجل` | `sklearn.externals.array_api_extra.angle` | دالة |
 | `سكليرن_أنديفينيد_ميتريك_تحذير` | `sklearn.exceptions.UndefinedMetricWarning` | دالة |
-| `سكليرن_أنرافيل_فهرس` | `sklearn.externals.array_api_extra.unravel_index` | دالة |
 | `سكليرن_أنستاك` | `sklearn.externals.array_api_compat.dask.array.unstack` | دالة |
 | `سكليرن_أنسيت_بيانات_وصفية_باسيد_خطأ` | `sklearn.exceptions.UnsetMetadataPassedError` | دالة |
 | `سكليرن_أنشئ_ديجونال` | `sklearn.externals.array_api_extra.create_diagonal` | دالة |
@@ -7157,7 +7148,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_أنيكو_لابيلس` | `sklearn.discriminant_analysis.unique_labels` | دالة |
 | `سكليرن_أنيكو_معكوس` | `sklearn.externals.array_api_compat.numpy.unique_inverse` | دالة |
 | `سكليرن_أنيكو_معكوس_نتيجة` | `sklearn.externals.array_api_compat.numpy.UniqueInverseResult` | دالة |
-| `سكليرن_أنين_1_د` | `sklearn.externals.array_api_extra.union1d` | دالة |
 | `سكليرن_أوك` | `sklearn.metrics.auc` | دالة |
 | `سكليرن_إجنور_ورنينجس` | `sklearn.utils.estimator_checks.ignore_warnings` | دالة |
 | `سكليرن_إدف` | `sklearn.feature_extraction.text.TfidfVectorizer.idf_` | دالة |
@@ -7183,7 +7173,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_إسوماب_حوّل` | `sklearn.manifold.Isomap.transform` | دالة |
 | `سكليرن_إسوماب_طابق` | `sklearn.manifold.Isomap.fit` | دالة |
 | `سكليرن_إسوماب_طابق_حوّل` | `sklearn.manifold.Isomap.fit_transform` | دالة |
-| `سكليرن_إسين` | `sklearn.externals.array_api_extra.isin` | دالة |
 | `سكليرن_إضافي_تريس_ريجريسور` | `sklearn.ensemble.ExtraTreesRegressor` | دالة |
 | `سكليرن_إضافي_تريس_مصنّف` | `sklearn.ensemble.ExtraTreesClassifier` | دالة |
 | `سكليرن_إضافي_شجرة_ريجريسور` | `sklearn.tree.ExtraTreeRegressor` | دالة |
@@ -7209,8 +7198,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_إكسبونينتيتين_هل_ستاتيناري` | `sklearn.gaussian_process.kernels.Exponentiation.is_stationary` | دالة |
 | `سكليرن_إكسبونينتيتين_هيبيرباراميتيرس` | `sklearn.gaussian_process.kernels.Exponentiation.hyperparameters` | دالة |
 | `سكليرن_إكستراكت_باتتشيس_2_د` | `sklearn.feature_extraction.image.extract_patches_2d` | دالة |
-| `سكليرن_إكستيرنالس_مصفوفة_واجهة_إضافي_نانمين_2` | `sklearn.externals.array_api_extra.nanmean` | دالة |
-| `سكليرن_إكستيرنالس_مصفوفة_واجهة_إضافي_نانمين_3` | `sklearn.externals.array_api_extra.nanmin` | دالة |
 | `سكليرن_إلاستيك_نيت` | `sklearn.linear_model.ElasticNet` | دالة |
 | `سكليرن_إلاستيك_نيت_CV` | `sklearn.linear_model.ElasticNetCV` | دالة |
 | `سكليرن_إلاستيك_نيت_CV_طابق` | `sklearn.linear_model.ElasticNetCV.fit` | دالة |
@@ -7282,11 +7269,8 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_احصل_شكل` | `sklearn.base.BiclusterMixin.get_shape` | دالة |
 | `سكليرن_احصل_ضبط` | `sklearn.get_config` | دالة |
 | `سكليرن_احصل_قطعة_ن_روس` | `sklearn.metrics.pairwise.get_chunk_n_rows` | دالة |
-| `سكليرن_احصل_لوجس` | `sklearn.callback.ScoringMonitor.get_logs` | دالة |
 | `سكليرن_احصل_ميتريك` | `sklearn.metrics.DistanceMetric.get_metric` | دالة |
 | `سكليرن_احصل_ن_ليفيس` | `sklearn.tree.BaseDecisionTree.get_n_leaves` | دالة |
-| `سكليرن_احصل_نطاق_أسماء` | `sklearn.calibration.get_namespace` | دالة |
-| `سكليرن_احصل_نطاق_أسماء_و_جهاز` | `sklearn.calibration.get_namespace_and_device` | دالة |
 | `سكليرن_احصل_وسوم` | `sklearn.base.get_tags` | دالة |
 | `سكليرن_اختر_K_بيست` | `sklearn.feature_selection.SelectKBest` | دالة |
 | `سكليرن_اختر_بيرسينتيل` | `sklearn.feature_selection.SelectPercentile` | دالة |
@@ -7298,8 +7282,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_اختر_من_نموذج_طابق` | `sklearn.feature_selection.SelectFromModel.fit` | دالة |
 | `سكليرن_اختر_من_نموذج_ن_فيتوريس_في` | `sklearn.feature_selection.SelectFromModel.n_features_in_` | دالة |
 | `سكليرن_ارسم_شجرة` | `sklearn.tree.plot_tree` | دالة |
-| `سكليرن_استدعِ_على_طابق_مهمة_بيجين` | `sklearn.callback.CallbackContext.call_on_fit_task_begin` | دالة |
-| `سكليرن_استدعِ_على_طابق_مهمة_نهاية` | `sklearn.callback.CallbackContext.call_on_fit_task_end` | دالة |
 | `سكليرن_اصنع_أنين` | `sklearn.pipeline.make_union` | دالة |
 | `سكليرن_اصنع_انحدار` | `sklearn.datasets.make_regression` | دالة |
 | `سكليرن_اصنع_بلوبس` | `sklearn.datasets.make_blobs` | دالة |
@@ -7328,7 +7310,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_اصنع_مونس` | `sklearn.datasets.make_moons` | دالة |
 | `سكليرن_اصنع_هاستي_10_2` | `sklearn.datasets.make_hastie_10_2` | دالة |
 | `سكليرن_اعرض_فيرسينس` | `sklearn.show_versions` | دالة |
-| `سكليرن_افتراضي_نوع_البيانات` | `sklearn.externals.array_api_extra.default_dtype` | دالة |
 | `سكليرن_افحص_X_ي` | `sklearn.utils.check_X_y` | دالة |
 | `سكليرن_افحص_إستيماتور` | `sklearn.utils.estimator_checks.check_estimator` | دالة |
 | `سكليرن_افحص_إستيماتور_ريبر` | `sklearn.utils.estimator_checks.check_estimator_repr` | دالة |
@@ -7379,7 +7360,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_افحص_ريجريسورس_لا_ديسيسين_دالة` | `sklearn.utils.estimator_checks.check_regressors_no_decision_function` | دالة |
 | `سكليرن_افحص_ريدونلي_ميماب_إدخال` | `sklearn.utils.estimator_checks.check_readonly_memmap_input` | دالة |
 | `سكليرن_افحص_ريكويريس_ي_نون` | `sklearn.utils.estimator_checks.check_requires_y_none` | دالة |
-| `سكليرن_افحص_سام_نطاق_أسماء` | `sklearn.discriminant_analysis.check_same_namespace` | دالة |
 | `سكليرن_افحص_سامبل_وزن_إكويفالينس_على_دينس_بيانات` | `sklearn.utils.estimator_checks.check_sample_weight_equivalence_on_dense_data` | دالة |
 | `سكليرن_افحص_سامبل_وزن_إكويفالينس_على_متناثر_بيانات` | `sklearn.utils.estimator_checks.check_sample_weight_equivalence_on_sparse_data` | دالة |
 | `سكليرن_افحص_سامبل_وغتس_باندا_سلسلة` | `sklearn.utils.estimator_checks.check_sample_weights_pandas_series` | دالة |
@@ -7416,7 +7396,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_افحص_قاموس_أنتشانجيد` | `sklearn.utils.estimator_checks.check_dict_unchanged` | دالة |
 | `سكليرن_افحص_قياسي` | `sklearn.utils.check_scalar` | دالة |
 | `سكليرن_افحص_كف` | `sklearn.calibration.check_cv` | دالة |
-| `سكليرن_افحص_كل_صفر_سامبل_وغتس_خطأ` | `sklearn.utils.estimator_checks.check_all_zero_sample_weights_error` | دالة |
 | `سكليرن_افحص_كلاسيفيرس_أصناف` | `sklearn.utils.estimator_checks.check_classifiers_classes` | دالة |
 | `سكليرن_افحص_كلاسيفيرس_انحدار_هدف` | `sklearn.utils.estimator_checks.check_classifiers_regression_target` | دالة |
 | `سكليرن_افحص_كلاسيفيرس_بريديكتينس` | `sklearn.utils.estimator_checks.check_classifiers_predictions` | دالة |
@@ -7436,8 +7415,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_افحص_مصفوفة` | `sklearn.base.check_array` | دالة |
 | `سكليرن_افحص_مصفوفة_واجهة_إدخال` | `sklearn.utils.estimator_checks.check_array_api_input` | دالة |
 | `سكليرن_افحص_مصفوفة_واجهة_إدخال_و_قيم` | `sklearn.utils.estimator_checks.check_array_api_input_and_values` | دالة |
-| `سكليرن_افحص_مصفوفة_واجهة_سام_نطاق_أسماء` | `sklearn.utils.estimator_checks.check_array_api_same_namespace` | دالة |
-| `سكليرن_افحص_مصفوفة_واجهة_ميكسيد_إنبوتس` | `sklearn.utils.estimator_checks.check_array_api_mixed_inputs` | دالة |
 | `سكليرن_افحص_مصنّف_بيانات_ليس_أن_مصفوفة` | `sklearn.utils.estimator_checks.check_classifier_data_not_an_array` | دالة |
 | `سكليرن_افحص_مصنّف_ليس_سوبورتينج_مولتيكلاس` | `sklearn.utils.estimator_checks.check_classifier_not_supporting_multiclass` | دالة |
 | `سكليرن_افحص_مصنّف_مولتياوتبوت` | `sklearn.utils.estimator_checks.check_classifier_multioutput` | دالة |
@@ -7463,7 +7440,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_باد` | `sklearn.externals.array_api_extra.pad` | دالة |
 | `سكليرن_باراليل` | `sklearn.calibration.Parallel` | دالة |
 | `سكليرن_باراميتريز_مع_تشيكس` | `sklearn.utils.estimator_checks.parametrize_with_checks` | دالة |
-| `سكليرن_بارتيتين` | `sklearn.externals.array_api_extra.partition` | دالة |
 | `سكليرن_بارتيل_ديبيندينس` | `sklearn.inspection.partial_dependence` | دالة |
 | `سكليرن_بارتيل_ديبيندينس_ديسبلاي` | `sklearn.inspection.PartialDependenceDisplay` | دالة |
 | `سكليرن_بارتيل_ديبيندينس_ديسبلاي_ارسم` | `sklearn.inspection.PartialDependenceDisplay.plot` | دالة |
@@ -7494,7 +7470,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_باييسين_ريدج_طابق` | `sklearn.linear_model.BayesianRidge.fit` | دالة |
 | `سكليرن_باييسين_غاوسي_ميكستور` | `sklearn.mixture.BayesianGaussianMixture` | دالة |
 | `سكليرن_بد_فيلنا` | `sklearn.utils.fixes.pd_fillna` | دالة |
-| `سكليرن_بروباجات_كالباك_سياق` | `sklearn.callback.CallbackContext.propagate_callback_context` | دالة |
 | `سكليرن_برودكاست_شابيس` | `sklearn.externals.array_api_extra.broadcast_shapes` | دالة |
 | `سكليرن_بريديفينيد_سبليت` | `sklearn.model_selection.PredefinedSplit` | دالة |
 | `سكليرن_بريديفينيد_سبليت_احصل_ن_سبليتس` | `sklearn.model_selection.PredefinedSplit.get_n_splits` | دالة |
@@ -7509,7 +7484,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_بريسيسين_ريكال_ديسبلاي_ارسم` | `sklearn.metrics.PrecisionRecallDisplay.plot` | دالة |
 | `سكليرن_بريسيسين_ريكال_ديسبلاي_من_إستيماتور` | `sklearn.metrics.PrecisionRecallDisplay.from_estimator` | دالة |
 | `سكليرن_بريسيسين_ريكال_ديسبلاي_من_بريديكتينس` | `sklearn.metrics.PrecisionRecallDisplay.from_predictions` | دالة |
-| `سكليرن_بريسيسين_ريكال_ديسبلاي_من_كف_نتائج` | `sklearn.metrics.PrecisionRecallDisplay.from_cv_results` | دالة |
 | `سكليرن_بريسيسين_ريكال_فسكور_دعم` | `sklearn.metrics.precision_recall_fscore_support` | دالة |
 | `سكليرن_بريسيسين_ريكال_منحنى` | `sklearn.metrics.precision_recall_curve` | دالة |
 | `سكليرن_بسيط_إمبوتير` | `sklearn.impute.SimpleImputer` | دالة |
@@ -7533,7 +7507,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_بولينوميل_كيرنيل` | `sklearn.metrics.pairwise.polynomial_kernel` | دالة |
 | `سكليرن_بونتش` | `sklearn.pipeline.Bunch` | دالة |
 | `سكليرن_بيانات_ديمينسيناليتي_تحذير` | `sklearn.exceptions.DataDimensionalityWarning` | دالة |
-| `سكليرن_بيانات_ك_باندا` | `sklearn.callback.ScoringMonitorLog.data_as_pandas` | دالة |
 | `سكليرن_بيانات_كونفيرسين_تحذير` | `sklearn.exceptions.DataConversionWarning` | دالة |
 | `سكليرن_بيانات_وصفية_راوتير` | `sklearn.calibration.MetadataRouter` | دالة |
 | `سكليرن_بيانات_وصفية_راوتير_أضف` | `sklearn.calibration.MetadataRouter.add` | دالة |
@@ -7599,8 +7572,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_ترونكاتيد_SVD_طابق` | `sklearn.decomposition.TruncatedSVD.fit` | دالة |
 | `سكليرن_ترونكاتيد_SVD_طابق_حوّل` | `sklearn.decomposition.TruncatedSVD.fit_transform` | دالة |
 | `سكليرن_ترونكاتيد_SVD_معكوس_حوّل` | `sklearn.decomposition.TruncatedSVD.inverse_transform` | دالة |
-| `سكليرن_تري_إنديسيس` | `sklearn.externals.array_api_extra.triu_indices` | دالة |
-| `سكليرن_تريل_إنديسيس` | `sklearn.externals.array_api_extra.tril_indices` | دالة |
 | `سكليرن_تسمية_بروباجاتين` | `sklearn.semi_supervised.LabelPropagation` | دالة |
 | `سكليرن_تسمية_بروباجاتين_طابق` | `sklearn.semi_supervised.LabelPropagation.fit` | دالة |
 | `سكليرن_تسمية_بيناريز` | `sklearn.calibration.label_binarize` | دالة |
@@ -7636,12 +7607,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_تفيدف_فيكتوريزير_حوّل` | `sklearn.feature_extraction.text.TfidfVectorizer.transform` | دالة |
 | `سكليرن_تفيدف_فيكتوريزير_طابق` | `sklearn.feature_extraction.text.TfidfVectorizer.fit` | دالة |
 | `سكليرن_تفيدف_فيكتوريزير_طابق_حوّل` | `sklearn.feature_extraction.text.TfidfVectorizer.fit_transform` | دالة |
-| `سكليرن_تقدم_شريط` | `sklearn.callback.ProgressBar` | دالة |
-| `سكليرن_تقدم_شريط_إعداد` | `sklearn.callback.ProgressBar.setup` | دالة |
-| `سكليرن_تقدم_شريط_تيردون` | `sklearn.callback.ProgressBar.teardown` | دالة |
-| `سكليرن_تقدم_شريط_على_طابق_مهمة_بيجين` | `sklearn.callback.ProgressBar.on_fit_task_begin` | دالة |
-| `سكليرن_تقدم_شريط_على_طابق_مهمة_نهاية` | `sklearn.callback.ProgressBar.on_fit_task_end` | دالة |
-| `سكليرن_تلقائي_بروباجاتيد_كالباك` | `sklearn.callback.AutoPropagatedCallback` | دالة |
 | `سكليرن_توب_ك_أكوراسي_درجة` | `sklearn.metrics.top_k_accuracy_score` | دالة |
 | `سكليرن_تونيد_ثريشولد_مصنّف_CV` | `sklearn.model_selection.TunedThresholdClassifierCV` | دالة |
 | `سكليرن_تونيد_ثريشولد_مصنّف_CV_احصل_بيانات_وصفية_راوتينج` | `sklearn.model_selection.TunedThresholdClassifierCV.get_metadata_routing` | دالة |
@@ -7659,7 +7624,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_جاما_ريجريسور` | `sklearn.linear_model.GammaRegressor` | دالة |
 | `سكليرن_جذر_مين_سكواريد_خطأ` | `sklearn.metrics.root_mean_squared_error` | دالة |
 | `سكليرن_جذر_مين_سكواريد_سجل_خطأ` | `sklearn.metrics.root_mean_squared_log_error` | دالة |
-| `سكليرن_جرادينت_بروبا` | `sklearn.calibration.HalfMultinomialLoss.gradient_proba` | دالة |
 | `سكليرن_جرادينت_بوستينج_ريجريسور` | `sklearn.ensemble.GradientBoostingRegressor` | دالة |
 | `سكليرن_جرادينت_بوستينج_ريجريسور_تنبأ` | `sklearn.ensemble.GradientBoostingRegressor.predict` | دالة |
 | `سكليرن_جرادينت_بوستينج_ريجريسور_ستاجيد_تنبأ` | `sklearn.ensemble.GradientBoostingRegressor.staged_predict` | دالة |
@@ -7714,7 +7678,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_خيارات` | `sklearn.metrics.pairwise.Options` | دالة |
 | `سكليرن_خيارات_هل_ساتيسفيد_حسب` | `sklearn.metrics.pairwise.Options.is_satisfied_by` | دالة |
 | `سكليرن_د_2_أبسولوت_خطأ_درجة` | `sklearn.metrics.d2_absolute_error_score` | دالة |
-| `سكليرن_د_2_برير_درجة` | `sklearn.metrics.d2_brier_score` | دالة |
 | `سكليرن_د_2_بينبال_درجة` | `sklearn.metrics.d2_pinball_score` | دالة |
 | `سكليرن_د_2_تويدي_درجة` | `sklearn.metrics.d2_tweedie_score` | دالة |
 | `سكليرن_د_2_سجل_لوس_درجة` | `sklearn.metrics.d2_log_loss_score` | دالة |
@@ -7748,8 +7711,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_ديت_منحنى_ديسبلاي_ارسم` | `sklearn.metrics.DetCurveDisplay.plot` | دالة |
 | `سكليرن_ديت_منحنى_ديسبلاي_من_إستيماتور` | `sklearn.metrics.DetCurveDisplay.from_estimator` | دالة |
 | `سكليرن_ديت_منحنى_ديسبلاي_من_بريديكتينس` | `sklearn.metrics.DetCurveDisplay.from_predictions` | دالة |
-| `سكليرن_ديج_2_راد` | `sklearn.externals.array_api_extra.deg2rad` | دالة |
-| `سكليرن_ديج_إنديسيس` | `sklearn.externals.array_api_extra.diag_indices` | دالة |
 | `سكليرن_ديجونال` | `sklearn.externals.array_api_compat.numpy.linalg.diagonal` | دالة |
 | `سكليرن_ديستانس_ميتريك` | `sklearn.metrics.DistanceMetric` | دالة |
 | `سكليرن_ديستانس_ميتريكس` | `sklearn.metrics.pairwise.distance_metrics` | دالة |
@@ -7784,7 +7745,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_ذاتي_تراينينج_مصنّف_طابق` | `sklearn.semi_supervised.SelfTrainingClassifier.fit` | دالة |
 | `سكليرن_ر_2_درجة` | `sklearn.metrics.r2_score` | دالة |
 | `سكليرن_ر_انحدار` | `sklearn.feature_selection.r_regression` | دالة |
-| `سكليرن_راد_2_ديج` | `sklearn.externals.array_api_extra.rad2deg` | دالة |
 | `سكليرن_راديس_نيغبورس_ترانسفورمير` | `sklearn.neighbors.RadiusNeighborsTransformer` | دالة |
 | `سكليرن_راديس_نيغبورس_ترانسفورمير_حوّل` | `sklearn.neighbors.RadiusNeighborsTransformer.transform` | دالة |
 | `سكليرن_راديس_نيغبورس_ترانسفورمير_طابق` | `sklearn.neighbors.RadiusNeighborsTransformer.fit` | دالة |
@@ -7896,12 +7856,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_سجل_ليكيليهود` | `sklearn.covariance.log_likelihood` | دالة |
 | `سكليرن_سفد_فليب` | `sklearn.utils.extmath.svd_flip` | دالة |
 | `سكليرن_سكواريد_نورم` | `sklearn.utils.extmath.squared_norm` | دالة |
-| `سكليرن_سكورينج_مونيتور` | `sklearn.callback.ScoringMonitor` | دالة |
-| `سكليرن_سكورينج_مونيتور_إعداد` | `sklearn.callback.ScoringMonitor.setup` | دالة |
-| `سكليرن_سكورينج_مونيتور_تيردون` | `sklearn.callback.ScoringMonitor.teardown` | دالة |
-| `سكليرن_سكورينج_مونيتور_سجل` | `sklearn.callback.ScoringMonitorLog` | دالة |
-| `سكليرن_سكورينج_مونيتور_على_طابق_مهمة_بيجين` | `sklearn.callback.ScoringMonitor.on_fit_task_begin` | دالة |
-| `سكليرن_سكورينج_مونيتور_على_طابق_مهمة_نهاية` | `sklearn.callback.ScoringMonitor.on_fit_task_end` | دالة |
 | `سكليرن_سكيب_اختبار_تحذير` | `sklearn.exceptions.SkipTestWarning` | دالة |
 | `سكليرن_سكيود_تشي_2_سامبلير` | `sklearn.kernel_approximation.SkewedChi2Sampler` | دالة |
 | `سكليرن_سكيود_تشي_2_سامبلير_حوّل` | `sklearn.kernel_approximation.SkewedChi2Sampler.transform` | دالة |
@@ -7910,15 +7864,12 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_سلوجديت_نتيجة` | `sklearn.externals.array_api_compat.numpy.linalg.SlogdetResult` | دالة |
 | `سكليرن_سماكوف` | `sklearn.manifold.smacof` | دالة |
 | `سكليرن_سوبتراكت` | `sklearn.externals.array_api_extra.at.subtract` | دالة |
-| `سكليرن_سوبكونتيكست` | `sklearn.callback.CallbackContext.subcontext` | دالة |
 | `سكليرن_سورت_رسم_بياني_حسب_صف_قيم` | `sklearn.neighbors.sort_graph_by_row_values` | دالة |
-| `سكليرن_سوفتماكس` | `sklearn.calibration.softmax` | دالة |
 | `سكليرن_سولف` | `sklearn.externals.array_api_compat.numpy.linalg.solve` | دالة |
 | `سكليرن_سوم` | `sklearn.gaussian_process.kernels.Sum` | دالة |
 | `سكليرن_سوم_ديج` | `sklearn.gaussian_process.kernels.Sum.diag` | دالة |
 | `سكليرن_سيتديف_1_د` | `sklearn.externals.array_api_extra.setdiff1d` | دالة |
 | `سكليرن_سيجمود_كيرنيل` | `sklearn.metrics.pairwise.sigmoid_kernel` | دالة |
-| `سكليرن_سيرتشسورتيد` | `sklearn.externals.array_api_extra.searchsorted` | دالة |
 | `سكليرن_سيكوينتيل_ميزة_سيليكتور` | `sklearn.feature_selection.SequentialFeatureSelector` | دالة |
 | `سكليرن_سيكوينتيل_ميزة_سيليكتور_احصل_بيانات_وصفية_راوتينج` | `sklearn.feature_selection.SequentialFeatureSelector.get_metadata_routing` | دالة |
 | `سكليرن_سيكوينتيل_ميزة_سيليكتور_طابق` | `sklearn.feature_selection.SequentialFeatureSelector.fit` | دالة |
@@ -7946,11 +7897,7 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_ضبط_سياق` | `sklearn.config_context` | دالة |
 | `سكليرن_ضرب` | `sklearn.gaussian_process.kernels.Product` | دالة |
 | `سكليرن_ضرب_ديج` | `sklearn.gaussian_process.kernels.Product.diag` | دالة |
-| `سكليرن_طابق_إنتيرسيبت_فقط` | `sklearn.calibration.HalfMultinomialLoss.fit_intercept_only` | دالة |
 | `سكليرن_طابق_فايليد_تحذير` | `sklearn.exceptions.FitFailedWarning` | دالة |
-| `سكليرن_طابق_كالباك` | `sklearn.callback.FitCallback` | دالة |
-| `سكليرن_طابق_كالباك_على_طابق_مهمة_بيجين` | `sklearn.callback.FitCallback.on_fit_task_begin` | دالة |
-| `سكليرن_طابق_كالباك_على_طابق_مهمة_نهاية` | `sklearn.callback.FitCallback.on_fit_task_end` | دالة |
 | `سكليرن_طبّق_وهير` | `sklearn.externals.array_api_extra.apply_where` | دالة |
 | `سكليرن_طريقة_تعيين` | `sklearn.calibration.MethodMapping` | دالة |
 | `سكليرن_طريقة_تعيين_أضف` | `sklearn.calibration.MethodMapping.add` | دالة |
@@ -8055,7 +8002,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_فول_ليك` | `sklearn.externals.array_api_compat.numpy.full_like` | دالة |
 | `سكليرن_فولكيس_مالوس_درجة` | `sklearn.metrics.fowlkes_mallows_score` | دالة |
 | `سكليرن_في_ميسور_درجة` | `sklearn.metrics.v_measure_score` | دالة |
-| `سكليرن_في_ي_ترو_نطاق` | `sklearn.calibration.HalfMultinomialLoss.in_y_true_range` | دالة |
 | `سكليرن_فيكدوت` | `sklearn.externals.array_api_compat.dask.array.vecdot` | دالة |
 | `سكليرن_فينفو` | `sklearn.externals.array_api_compat.numpy.finfo` | دالة |
 | `سكليرن_قاموس_فيكتوريزير` | `sklearn.feature_extraction.DictVectorizer` | دالة |
@@ -8076,9 +8022,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_ك_عشري_مصفوفة` | `sklearn.utils.as_float_array` | دالة |
 | `سكليرن_ك_مينس` | `sklearn.cluster.k_means` | دالة |
 | `سكليرن_كاتشيد_أنيكو` | `sklearn.utils.multiclass.cached_unique` | دالة |
-| `سكليرن_كالباك_دعم_خليط` | `sklearn.callback.CallbackSupportMixin` | دالة |
-| `سكليرن_كالباك_دعم_خليط_عيّن_كالباكس` | `sklearn.callback.CallbackSupportMixin.set_callbacks` | دالة |
-| `سكليرن_كالباك_سياق` | `sklearn.callback.CallbackContext` | دالة |
 | `سكليرن_كاليبراتيد_مصنّف_CV` | `sklearn.calibration.CalibratedClassifierCV` | دالة |
 | `سكليرن_كاليبراتيد_مصنّف_CV_احصل_بيانات_وصفية_راوتينج` | `sklearn.calibration.CalibratedClassifierCV.get_metadata_routing` | دالة |
 | `سكليرن_كاليبراتيد_مصنّف_CV_تنبأ` | `sklearn.calibration.CalibratedClassifierCV.predict` | دالة |
@@ -8101,9 +8044,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_كل_دوال` | `sklearn.utils.discovery.all_functions` | دالة |
 | `سكليرن_كل_ديسبلايس` | `sklearn.utils.discovery.all_displays` | دالة |
 | `سكليرن_كلاسيفيكاتين_ريبورت` | `sklearn.metrics.classification_report` | دالة |
-| `سكليرن_كلاسيكال_MDS` | `sklearn.manifold.ClassicalMDS` | دالة |
-| `سكليرن_كلاسيكال_MDS_طابق` | `sklearn.manifold.ClassicalMDS.fit` | دالة |
-| `سكليرن_كلاسيكال_MDS_طابق_حوّل` | `sklearn.manifold.ClassicalMDS.fit_transform` | دالة |
 | `سكليرن_كلوستير_أبتيكس_دبسكان` | `sklearn.cluster.cluster_optics_dbscan` | دالة |
 | `سكليرن_كلوستير_أبتيكس_كسي` | `sklearn.cluster.cluster_optics_xi` | دالة |
 | `سكليرن_كلوستير_أفينيتي_بروباجاتين_2` | `sklearn.cluster.AffinityPropagation` | دالة |
@@ -8145,7 +8085,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_كونستانت_كيرنيل_ديج` | `sklearn.gaussian_process.kernels.ConstantKernel.diag` | دالة |
 | `سكليرن_كونسينسوس_درجة` | `sklearn.metrics.consensus_score` | دالة |
 | `سكليرن_كونفوسين_مصفوفة` | `sklearn.metrics.confusion_matrix` | دالة |
-| `سكليرن_كونفوسين_مصفوفة_أت_ثريشولدس` | `sklearn.metrics.confusion_matrix_at_thresholds` | دالة |
 | `سكليرن_كونفوسين_مصفوفة_ديسبلاي` | `sklearn.metrics.ConfusionMatrixDisplay` | دالة |
 | `سكليرن_كونفوسين_مصفوفة_ديسبلاي_ارسم` | `sklearn.metrics.ConfusionMatrixDisplay.plot` | دالة |
 | `سكليرن_كونفوسين_مصفوفة_ديسبلاي_من_إستيماتور` | `sklearn.metrics.ConfusionMatrixDisplay.from_estimator` | دالة |
@@ -8222,7 +8161,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_لوجيستيك_انحدار_تنبأ_بروبا` | `sklearn.linear_model.LogisticRegression.predict_proba` | دالة |
 | `سكليرن_لوجيستيك_انحدار_تنبأ_سجل_بروبا` | `sklearn.linear_model.LogisticRegression.predict_log_proba` | دالة |
 | `سكليرن_لوجيستيك_انحدار_طابق` | `sklearn.linear_model.LogisticRegression.fit` | دالة |
-| `سكليرن_لوجيستيك_انحدار_عيّن_كالباكس` | `sklearn.linear_model.LogisticRegression.set_callbacks` | دالة |
 | `سكليرن_لوكال_اوتلير_عامل` | `sklearn.neighbors.LocalOutlierFactor` | دالة |
 | `سكليرن_لوكال_اوتلير_عامل_طابق` | `sklearn.neighbors.LocalOutlierFactor.fit` | دالة |
 | `سكليرن_لوكالي_خطي_إمبيدينج_حوّل` | `sklearn.manifold.LocallyLinearEmbedding.transform` | دالة |
@@ -8285,7 +8223,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_متناثر_كودير_طابق` | `sklearn.decomposition.SparseCoder.fit` | دالة |
 | `سكليرن_متناثر_كودير_معكوس_حوّل` | `sklearn.decomposition.SparseCoder.inverse_transform` | دالة |
 | `سكليرن_متناثر_كوف` | `sklearn.linear_model.ElasticNet.sparse_coef_` | دالة |
-| `سكليرن_متناثر_ماتمول_إلى_دينس` | `sklearn.utils.extmath.sparse_matmul_to_dense` | دالة |
 | `سكليرن_متين_سكالير` | `sklearn.preprocessing.RobustScaler` | دالة |
 | `سكليرن_متين_سكالير_حوّل` | `sklearn.preprocessing.RobustScaler.transform` | دالة |
 | `سكليرن_متين_سكالير_طابق` | `sklearn.preprocessing.RobustScaler.fit` | دالة |
@@ -8329,7 +8266,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_مصنّف_تشاين_طابق` | `sklearn.multioutput.ClassifierChain.fit` | دالة |
 | `سكليرن_مصنّف_خليط` | `sklearn.base.ClassifierMixin` | دالة |
 | `سكليرن_مصنّف_خليط_درجة` | `sklearn.base.ClassifierMixin.score` | دالة |
-| `سكليرن_مع_كالباكس` | `sklearn.callback.with_callbacks` | دالة |
 | `سكليرن_معامل_سامبلير` | `sklearn.model_selection.ParameterSampler` | دالة |
 | `سكليرن_معامل_شبكة` | `sklearn.model_selection.ParameterGrid` | دالة |
 | `سكليرن_معاملات_قاموس` | `sklearn.base.ParamsDict` | دالة |
@@ -8340,13 +8276,11 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_موتول_معلومات_درجة` | `sklearn.metrics.mutual_info_score` | دالة |
 | `سكليرن_موتول_معلومات_كلاسيف` | `sklearn.feature_selection.mutual_info_classif` | دالة |
 | `سكليرن_موجب_سبيكتروم_تحذير` | `sklearn.exceptions.PositiveSpectrumWarning` | دالة |
-| `سكليرن_موف_إلى` | `sklearn.calibration.move_to` | دالة |
 | `سكليرن_مولتيبلي` | `sklearn.externals.array_api_extra.at.multiply` | دالة |
 | `سكليرن_مولتيلابيل` | `sklearn.multiclass.OneVsRestClassifier.multilabel_` | دالة |
 | `سكليرن_مولتيلابيل_كونفوسين_مصفوفة` | `sklearn.metrics.multilabel_confusion_matrix` | دالة |
 | `سكليرن_مولتينوميل_NB` | `sklearn.naive_bayes.MultinomialNB` | دالة |
 | `سكليرن_ميتا_إستيماتور_خليط` | `sklearn.base.MetaEstimatorMixin` | دالة |
-| `سكليرن_ميتريك_أت_ثريشولدس` | `sklearn.metrics.metric_at_thresholds` | دالة |
 | `سكليرن_ميدين_أبسولوت_خطأ` | `sklearn.metrics.median_absolute_error` | دالة |
 | `سكليرن_ميزة_أجلوميراتين` | `sklearn.cluster.FeatureAgglomeration` | دالة |
 | `سكليرن_ميزة_أجلوميراتين_طابق` | `sklearn.cluster.FeatureAgglomeration.fit` | دالة |
@@ -8398,15 +8332,11 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_ميني_باتتش_ديكتيناري_ليرنينج_طابق` | `sklearn.decomposition.MiniBatchDictionaryLearning.fit` | دالة |
 | `سكليرن_ميني_باتتش_متناثر_PCA` | `sklearn.decomposition.MiniBatchSparsePCA` | دالة |
 | `سكليرن_ن_ديمس` | `sklearn.gaussian_process.kernels.Kernel.n_dims` | دالة |
-| `سكليرن_نان_إلى_نوم` | `sklearn.externals.array_api_extra.nan_to_num` | دالة |
 | `سكليرن_نان_إوكليدين_ديستانسيس` | `sklearn.metrics.nan_euclidean_distances` | دالة |
-| `سكليرن_نانسوم` | `sklearn.externals.array_api_extra.nansum` | دالة |
-| `سكليرن_نانماكس` | `sklearn.externals.array_api_extra.nanmax` | دالة |
 | `سكليرن_ندكج_درجة` | `sklearn.metrics.ndcg_score` | دالة |
 | `سكليرن_نسبي_كوادراتيك` | `sklearn.gaussian_process.kernels.RationalQuadratic` | دالة |
 | `سكليرن_نسبي_كوادراتيك_هيبيرباراميتير_طول_مقياس` | `sklearn.gaussian_process.kernels.RationalQuadratic.hyperparameter_length_scale` | دالة |
 | `سكليرن_نص_خيارات` | `sklearn.calibration.StrOptions` | دالة |
-| `سكليرن_نطاق_أسماء_و_جهاز` | `sklearn.utils.estimator_checks.NamespaceAndDevice` | دالة |
 | `سكليرن_نمباي_أرانج` | `sklearn.externals.array_api_compat.numpy.arange` | دالة |
 | `سكليرن_نمباي_أرجسورت` | `sklearn.externals.array_api_compat.numpy.argsort` | دالة |
 | `سكليرن_نمباي_أساراي` | `sklearn.externals.array_api_compat.numpy.asarray` | دالة |
@@ -8448,9 +8378,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_هافيرسين_ديستانسيس` | `sklearn.metrics.pairwise.haversine_distances` | دالة |
 | `سكليرن_هالف_بينوميل_لوس` | `sklearn.calibration.HalfBinomialLoss` | دالة |
 | `سكليرن_هالف_بينوميل_لوس_تنبأ_بروبا` | `sklearn.calibration.HalfBinomialLoss.predict_proba` | دالة |
-| `سكليرن_هالف_مولتينوميل_لوس` | `sklearn.calibration.HalfMultinomialLoss` | دالة |
-| `سكليرن_هالف_مولتينوميل_لوس_تنبأ_بروبا` | `sklearn.calibration.HalfMultinomialLoss.predict_proba` | دالة |
-| `سكليرن_هالف_مولتينوميل_لوس_مصفوفة_واجهة` | `sklearn.calibration.HalfMultinomialLossArrayAPI` | دالة |
 | `سكليرن_هالفينج_شبكة_ابحث_CV` | `sklearn.model_selection.HalvingGridSearchCV` | دالة |
 | `سكليرن_هالفينج_عشوائي_ابحث_CV` | `sklearn.model_selection.HalvingRandomSearchCV` | دالة |
 | `سكليرن_هامينج_لوس` | `sklearn.metrics.hamming_loss` | دالة |
@@ -8465,8 +8392,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_هدف_مرمّز_طابق_حوّل` | `sklearn.preprocessing.TargetEncoder.fit_transform` | دالة |
 | `سكليرن_هفت` | `sklearn.externals.array_api_compat.numpy.fft.hfft` | دالة |
 | `سكليرن_هل_اوتلير_كاشف` | `sklearn.base.is_outlier_detector` | دالة |
-| `سكليرن_هل_باندا_دف_أو_سلسلة` | `sklearn.utils.validation.is_pandas_df_or_series` | دالة |
-| `سكليرن_هل_باندا_نا` | `sklearn.base.is_pandas_na` | دالة |
 | `سكليرن_هل_بيداتا_متناثر_مصفوفة` | `sklearn.externals.array_api_compat.is_pydata_sparse_array` | دالة |
 | `سكليرن_هل_بيداتا_متناثر_نطاق_أسماء` | `sklearn.externals.array_api_compat.is_pydata_sparse_namespace` | دالة |
 | `سكليرن_هل_تورتش_مصفوفة` | `sklearn.externals.array_api_compat.is_torch_array` | دالة |
@@ -8527,7 +8452,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_واحد_فس_واحد_مصنّف_ديسيسين_دالة` | `sklearn.multiclass.OneVsOneClassifier.decision_function` | دالة |
 | `سكليرن_واحد_فس_واحد_مصنّف_طابق` | `sklearn.multiclass.OneVsOneClassifier.fit` | دالة |
 | `سكليرن_واحد_فس_واحد_مصنّف_ن_أصناف` | `sklearn.multiclass.OneVsOneClassifier.n_classes_` | دالة |
-| `سكليرن_واحد_هوت` | `sklearn.externals.array_api_extra.one_hot` | دالة |
 | `سكليرن_واحد_هوت_مرمّز` | `sklearn.preprocessing.OneHotEncoder` | دالة |
 | `سكليرن_واحد_هوت_مرمّز_احصل_ميزة_أسماء_اوت` | `sklearn.preprocessing.OneHotEncoder.get_feature_names_out` | دالة |
 | `سكليرن_واحد_هوت_مرمّز_حوّل` | `sklearn.preprocessing.OneHotEncoder.transform` | دالة |
@@ -8542,7 +8466,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سكليرن_ولّد_غير_صالح_معامل_فال` | `sklearn.utils.estimator_checks.generate_invalid_param_val` | دالة |
 | `سكليرن_وهيت_كيرنيل` | `sklearn.gaussian_process.kernels.WhiteKernel` | دالة |
 | `سكليرن_وهيت_كيرنيل_ديج` | `sklearn.gaussian_process.kernels.WhiteKernel.diag` | دالة |
-| `سكليرن_يلد_ميكسيد_نطاق_أسماء_إدخال_بيرموتاتينس` | `sklearn.utils.estimator_checks.yield_mixed_namespace_input_permutations` | دالة |
 | `سكليرن_يلد_نطاق_أسماء_جهاز_نوع_البيانات_كومبيناتينس` | `sklearn.utils.estimator_checks.yield_namespace_device_dtype_combinations` | دالة |
 | `سيلينيم_WPE_ويب_كيت` | `selenium.webdriver.WPEWebKit` | دالة |
 | `سيلينيم_WPE_ويب_كيت_خدمة` | `selenium.webdriver.WPEWebKitService` | دالة |
@@ -8644,8 +8567,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_أكتين_تشاينس_مفتاح_أب` | `selenium.webdriver.ActionChains.key_up` | دالة |
 | `سيلينيم_أكتين_تشاينس_مفتاح_دون` | `selenium.webdriver.ActionChains.key_down` | دالة |
 | `سيلينيم_أكسيسيبل_اسم` | `selenium.webdriver.common.action_chains.WebElement.accessible_name` | دالة |
-| `سيلينيم_أكسيسيبيليتي_سنابشوتير` | `selenium.webdriver.remote.accessibility_snapshot.AccessibilitySnapshotter` | دالة |
-| `سيلينيم_أكسيسيبيليتي_عقدة` | `selenium.webdriver.remote.accessibility_snapshot.AccessibilityNode` | دالة |
 | `سيلينيم_أكسيسيبيليتي_لوكاتور` | `selenium.webdriver.common.bidi.browsing_context.AccessibilityLocator` | دالة |
 | `سيلينيم_أكلوس` | `selenium.webdriver.common.bidi.cdp.CdpConnection.aclose` | دالة |
 | `سيلينيم_أليرت_أرسل_مفاتيح` | `selenium.webdriver.common.alert.Alert.send_keys` | دالة |
@@ -8685,7 +8606,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_أنيكسبيكتيد_وسم_اسم_استثناء` | `selenium.common.UnexpectedTagNameException` | دالة |
 | `سيلينيم_أنينستال_أدون` | `selenium.webdriver.Firefox.uninstall_addon` | دالة |
 | `سيلينيم_أنينستال_معاملات` | `selenium.webdriver.common.bidi.webextension.UninstallParameters` | دالة |
-| `سيلينيم_أنينستال_ويب_امتداد` | `selenium.webdriver.Remote.uninstall_web_extension` | دالة |
 | `سيلينيم_أوتوديتيكت_وكيل_كونفيجوراتين` | `selenium.webdriver.common.bidi.session.AutodetectProxyConfiguration` | دالة |
 | `سيلينيم_أوثينتيكاتين_طلب` | `selenium.webdriver.common.bidi.network.AuthenticationRequest` | دالة |
 | `سيلينيم_أوثينتيكاتين_طلب_كانسيل` | `selenium.webdriver.common.bidi.network.AuthenticationRequest.cancel` | دالة |
@@ -8711,13 +8631,10 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_إطار_إلى_ب_أفايلابل_و_سوتتش_إلى_إت` | `selenium.webdriver.support.expected_conditions.frame_to_be_available_and_switch_to_it` | دالة |
 | `سيلينيم_إفالوت` | `selenium.webdriver.common.bidi.Script.evaluate` | دالة |
 | `سيلينيم_إفالوت_معاملات` | `selenium.webdriver.common.bidi.script.EvaluateParameters` | دالة |
-| `سيلينيم_إفالوتين_نتيجة_استثناء` | `selenium.webdriver.common.bidi.script.EvaluationResultException` | دالة |
-| `سيلينيم_إفالوتين_نتيجة_سوكسيس` | `selenium.webdriver.common.bidi.script.EvaluationResultSuccess` | دالة |
 | `سيلينيم_إكسبيريمينتال_خيارات` | `selenium.webdriver.chrome.options.ChromiumOptions.experimental_options` | دالة |
 | `سيلينيم_إكسيكوت_بينيد` | `selenium.webdriver.common.bidi.script.execute_pinned` | دالة |
 | `سيلينيم_إلى_ريغت_من` | `selenium.webdriver.remote.webdriver.RelativeBy.to_right_of` | دالة |
 | `سيلينيم_إلى_ليفت_من` | `selenium.webdriver.remote.webdriver.RelativeBy.to_left_of` | دالة |
-| `سيلينيم_إلى_نص` | `selenium.webdriver.remote.accessibility_snapshot.AccessibilityNode.to_text` | دالة |
 | `سيلينيم_إم_أكتيفاتين_فايليد_استثناء` | `selenium.common.ImeActivationFailedException` | دالة |
 | `سيلينيم_إم_ليس_أفايلابل_استثناء` | `selenium.common.ImeNotAvailableException` | دالة |
 | `سيلينيم_إمبليسيتلي_وايت` | `selenium.webdriver.Remote.implicitly_wait` | دالة |
@@ -8731,7 +8648,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_إنستال_أدون` | `selenium.webdriver.Firefox.install_addon` | دالة |
 | `سيلينيم_إنستال_معاملات` | `selenium.webdriver.common.bidi.webextension.InstallParameters` | دالة |
 | `سيلينيم_إنستال_نتيجة` | `selenium.webdriver.common.bidi.webextension.InstallResult` | دالة |
-| `سيلينيم_إنستال_ويب_امتداد` | `selenium.webdriver.Remote.install_web_extension` | دالة |
 | `سيلينيم_إنسيكور_سيرتيفيكات_استثناء` | `selenium.common.InsecureCertificateException` | دالة |
 | `سيلينيم_إنف` | `selenium.webdriver.remote.server.Server.env` | دالة |
 | `سيلينيم_إنف_مسار` | `selenium.webdriver.common.driver_finder.Service.env_path` | دالة |
@@ -8921,7 +8837,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_بعيد_أضف_كريدينتيل` | `selenium.webdriver.Remote.add_credential` | دالة |
 | `سيلينيم_بعيد_أضف_كوكي` | `selenium.webdriver.Remote.add_cookie` | دالة |
 | `سيلينيم_بعيد_أغلق` | `selenium.webdriver.Remote.close` | دالة |
-| `سيلينيم_بعيد_أكسيسيبيليتي_سنابشوت` | `selenium.webdriver.Remote.accessibility_snapshot` | دالة |
 | `سيلينيم_بعيد_أنبين` | `selenium.webdriver.Remote.unpin` | دالة |
 | `سيلينيم_بعيد_إدخال` | `selenium.webdriver.Remote.input` | دالة |
 | `سيلينيم_بعيد_إكسيكوت` | `selenium.webdriver.Remote.execute` | دالة |
@@ -9048,10 +8963,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_بيفور_نافيجات_فورورد` | `selenium.webdriver.support.abstract_event_listener.AbstractEventListener.before_navigate_forward` | دالة |
 | `سيلينيم_بيلو` | `selenium.webdriver.remote.webdriver.RelativeBy.below` | دالة |
 | `سيلينيم_بين_سكربت` | `selenium.webdriver.Remote.pin_script` | دالة |
-| `سيلينيم_بينيد_سكربت` | `selenium.webdriver.remote.script.PinnedScript` | دالة |
-| `سيلينيم_بينيد_سكربت_ريلم` | `selenium.webdriver.remote.script.PinnedScript.realm` | دالة |
-| `سيلينيم_بينيد_سكربت_مصدر` | `selenium.webdriver.remote.script.PinnedScript.source` | دالة |
-| `سيلينيم_بينيد_سكربت_معرّف` | `selenium.webdriver.remote.script.PinnedScript.id` | دالة |
 | `سيلينيم_تاريخ_بعيد_قيمة` | `selenium.webdriver.common.bidi.script.DateRemoteValue` | دالة |
 | `سيلينيم_تاريخ_لوكال_قيمة` | `selenium.webdriver.common.bidi.script.DateLocalValue` | دالة |
 | `سيلينيم_تحقق_دونلود_بيهافير` | `selenium.webdriver.common.bidi.browser.validate_download_behavior` | دالة |
@@ -9184,7 +9095,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_دراج_و_أسقط_حسب_إزاحة` | `selenium.webdriver.ActionChains.drag_and_drop_by_offset` | دالة |
 | `سيلينيم_دريفير_فيندير` | `selenium.webdriver.chromium.webdriver.DriverFinder` | دالة |
 | `سيلينيم_دوم_إنابل` | `selenium.webdriver.common.bidi.cdp.CdpSession.dom_enable` | دالة |
-| `سيلينيم_دوم_موتاتين` | `selenium.webdriver.remote.script.DomMutation` | دالة |
 | `سيلينيم_دوم_موتاتين_سجل_مركزي` | `selenium.webdriver.common.bidi.script.DomMutationRegistry` | دالة |
 | `سيلينيم_دوم_موتاتين_سجل_مركزي_أضف_معالج` | `selenium.webdriver.common.bidi.script.DomMutationRegistry.add_handler` | دالة |
 | `سيلينيم_دوم_موتاتين_سجل_مركزي_احذف_معالج` | `selenium.webdriver.common.bidi.script.DomMutationRegistry.remove_handler` | دالة |
@@ -9211,7 +9121,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_ديسون_بيانات_معاملات` | `selenium.webdriver.common.bidi.network.DisownDataParameters` | دالة |
 | `سيلينيم_ديسون_معاملات` | `selenium.webdriver.common.bidi.script.DisownParameters` | دالة |
 | `سيلينيم_ديسيريد_كابابيليتيس` | `selenium.webdriver.DesiredCapabilities` | دالة |
-| `سيلينيم_ديسيريليز_نتيجة` | `selenium.webdriver.remote.script.deserialize_result` | دالة |
 | `سيلينيم_ديسيليكت_حسب_فهرس` | `selenium.webdriver.support.select.Select.deselect_by_index` | دالة |
 | `سيلينيم_ديسيليكت_حسب_فيسيبل_نص` | `selenium.webdriver.support.select.Select.deselect_by_visible_text` | دالة |
 | `سيلينيم_ديسيليكت_حسب_قيمة` | `selenium.webdriver.support.select.Select.deselect_by_value` | دالة |
@@ -9301,31 +9210,12 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_سكربت_احذف_حدث_معالج` | `selenium.webdriver.common.bidi.Script.remove_event_handler` | دالة |
 | `سيلينيم_سكربت_استثناء_ديتايلس` | `selenium.webdriver.common.bidi.script.ExceptionDetails` | دالة |
 | `سيلينيم_سكربت_امسح_حدث_معالجات` | `selenium.webdriver.common.bidi.Script.clear_event_handlers` | دالة |
-| `سيلينيم_سكربت_خطأ` | `selenium.webdriver.remote.script.ScriptError` | دالة |
 | `سيلينيم_سكربت_ديسون` | `selenium.webdriver.common.bidi.Script.disown` | دالة |
 | `سيلينيم_سكربت_رسالة` | `selenium.webdriver.common.bidi.script.Message` | دالة |
 | `سيلينيم_سكربت_ستاك_تراس` | `selenium.webdriver.common.bidi.script.StackTrace` | دالة |
-| `سيلينيم_سكربت_سكربت` | `selenium.webdriver.remote.script.Script` | دالة |
-| `سيلينيم_سكربت_سكربت_أضف_جافاسكريبت_خطأ_معالج` | `selenium.webdriver.remote.script.Script.add_javascript_error_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_أضف_خطأ_معالج` | `selenium.webdriver.remote.script.Script.add_error_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_أضف_دوم_موتاتين_معالج` | `selenium.webdriver.remote.script.Script.add_dom_mutation_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_أضف_طرفية_رسالة_معالج` | `selenium.webdriver.remote.script.Script.add_console_message_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_أضف_طرفية_معالج` | `selenium.webdriver.remote.script.Script.add_console_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_أنبين` | `selenium.webdriver.remote.script.Script.unpin` | دالة |
-| `سيلينيم_سكربت_سكربت_إكسيكوت` | `selenium.webdriver.remote.script.Script.execute` | دالة |
-| `سيلينيم_سكربت_سكربت_احذف_جافاسكريبت_خطأ_معالج` | `selenium.webdriver.remote.script.Script.remove_javascript_error_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_احذف_خطأ_معالج` | `selenium.webdriver.remote.script.Script.remove_error_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_احذف_دوم_موتاتين_معالج` | `selenium.webdriver.remote.script.Script.remove_dom_mutation_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_احذف_طرفية_رسالة_معالج` | `selenium.webdriver.remote.script.Script.remove_console_message_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_احذف_طرفية_معالج` | `selenium.webdriver.remote.script.Script.remove_console_handler` | دالة |
-| `سيلينيم_سكربت_سكربت_امسح_خطأ_معالجات` | `selenium.webdriver.remote.script.Script.clear_error_handlers` | دالة |
-| `سيلينيم_سكربت_سكربت_امسح_دوم_موتاتين_معالجات` | `selenium.webdriver.remote.script.Script.clear_dom_mutation_handlers` | دالة |
-| `سيلينيم_سكربت_سكربت_امسح_طرفية_معالجات` | `selenium.webdriver.remote.script.Script.clear_console_handlers` | دالة |
-| `سيلينيم_سكربت_سكربت_بين` | `selenium.webdriver.remote.script.Script.pin` | دالة |
 | `سيلينيم_سكربت_مصدر` | `selenium.webdriver.common.bidi.script.Source` | دالة |
 | `سيلينيم_سكربت_مفتاح` | `selenium.webdriver.remote.script_key.ScriptKey` | دالة |
 | `سيلينيم_سكربت_مفتاح_معرّف` | `selenium.webdriver.remote.script_key.ScriptKey.id` | دالة |
-| `سيلينيم_سكربت_نتيجة` | `selenium.webdriver.remote.script.ScriptResult` | دالة |
 | `سيلينيم_سكربت_نتيجة_أونيرشيب` | `selenium.webdriver.common.bidi.script.ResultOwnership` | دالة |
 | `سيلينيم_سكربت_نص_قيمة` | `selenium.webdriver.common.bidi.script.StringValue` | دالة |
 | `سيلينيم_سكرول` | `selenium.webdriver.common.actions.action_builder.WheelActions.scroll` | دالة |
@@ -9339,7 +9229,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_سكرينشوت_استثناء` | `selenium.common.ScreenshotException` | دالة |
 | `سيلينيم_سكرينشوت_ك_أساس_64` | `selenium.webdriver.common.action_chains.WebElement.screenshot_as_base64` | دالة |
 | `سيلينيم_سكرينشوت_ك_بنج` | `selenium.webdriver.common.action_chains.WebElement.screenshot_as_png` | دالة |
-| `سيلينيم_سنابشوت` | `selenium.webdriver.remote.accessibility_snapshot.AccessibilitySnapshotter.snapshot` | دالة |
 | `سيلينيم_سوبسكريب` | `selenium.webdriver.common.bidi.Session.subscribe` | دالة |
 | `سيلينيم_سوبسكريب_معاملات` | `selenium.webdriver.common.bidi.session.SubscribeParameters` | دالة |
 | `سيلينيم_سوبسكريب_نتيجة` | `selenium.webdriver.common.bidi.session.SubscribeResult` | دالة |
@@ -9355,7 +9244,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_سياق_لوكاتور` | `selenium.webdriver.common.bidi.browsing_context.ContextLocator` | دالة |
 | `سيلينيم_سياق_هدف` | `selenium.webdriver.common.bidi.script.ContextTarget` | دالة |
 | `سيلينيم_سيجن_عدّ` | `selenium.webdriver.common.virtual_authenticator.Credential.sign_count` | دالة |
-| `سيلينيم_سيريليز_أرجومينت` | `selenium.webdriver.remote.script.serialize_argument` | دالة |
 | `سيلينيم_سيلينيم_مدير` | `selenium.webdriver.common.driver_finder.SeleniumManager` | دالة |
 | `سيلينيم_سيمولات_أدابتير` | `selenium.webdriver.common.bidi.Bluetooth.simulate_adapter` | دالة |
 | `سيلينيم_سيمولات_أدابتير_معاملات` | `selenium.webdriver.common.bidi.bluetooth.SimulateAdapterParameters` | دالة |
@@ -9404,7 +9292,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_صفحة_مصدر` | `selenium.webdriver.Remote.page_source` | دالة |
 | `سيلينيم_صندوق_كليب_ريكتانجل` | `selenium.webdriver.common.bidi.browsing_context.BoxClipRectangle` | دالة |
 | `سيلينيم_صورة_نسّق` | `selenium.webdriver.common.bidi.browsing_context.ImageFormat` | دالة |
-| `سيلينيم_طرفية_رسالة` | `selenium.webdriver.remote.script.ConsoleMessage` | دالة |
 | `سيلينيم_طرفية_سجل_مدخل` | `selenium.webdriver.common.bidi.log.ConsoleLogEntry` | دالة |
 | `سيلينيم_طرفية_سجل_مدخل_من_جيسون` | `selenium.webdriver.common.bidi.log.ConsoleLogEntry.from_json` | دالة |
 | `سيلينيم_طرفية_طرفية` | `selenium.webdriver.common.bidi.console.Console` | دالة |
@@ -9427,7 +9314,6 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_عقدة_بعيد_قيمة` | `selenium.webdriver.common.bidi.script.NodeRemoteValue` | دالة |
 | `سيلينيم_عقدة_خصائص` | `selenium.webdriver.common.bidi.script.NodeProperties` | دالة |
 | `سيلينيم_عقدة_قائمة_بعيد_قيمة` | `selenium.webdriver.common.bidi.script.NodeListRemoteValue` | دالة |
-| `سيلينيم_عقدة_من_ور` | `selenium.webdriver.remote.accessibility_snapshot.node_from_wire` | دالة |
 | `سيلينيم_على` | `selenium.webdriver.remote.webdriver.WebSocketConnection.on` | دالة |
 | `سيلينيم_على_استثناء` | `selenium.webdriver.support.abstract_event_listener.AbstractEventListener.on_exception` | دالة |
 | `سيلينيم_عميل_ضبط_ريسيت_تيمياوت` | `selenium.webdriver.chrome.remote_connection.ClientConfig.reset_timeout` | دالة |
@@ -9722,15 +9608,12 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_واجهة_استجابة_جسم` | `selenium.webdriver.common.api_request_context.APIResponse.body` | دالة |
 | `سيلينيم_واجهة_استجابة_نص` | `selenium.webdriver.common.api_request_context.APIResponse.text` | دالة |
 | `سيلينيم_واجهة_طلب_سياق` | `selenium.webdriver.common.api_request_context.APIRequestContext` | دالة |
-| `سيلينيم_واجهة_طلب_سياق_كوكي` | `selenium.webdriver.common.api_request_context.Cookie` | دالة |
 | `سيلينيم_واجهة_طلب_فايلور` | `selenium.webdriver.common.api_request_context.APIRequestFailure` | دالة |
 | `سيلينيم_واصف_حدث_جينيراتيد` | `selenium.webdriver.common.bidi.Bluetooth.descriptor_event_generated` | دالة |
 | `سيلينيم_واصف_حدث_جينيراتيد_معاملات` | `selenium.webdriver.common.bidi.bluetooth.DescriptorEventGeneratedParameters` | دالة |
 | `سيلينيم_وايت_لأجل` | `selenium.webdriver.common.bidi.cdp.CdpBase.wait_for` | دالة |
 | `سيلينيم_وبدريفير_أمر` | `selenium.webdriver.chromium.webdriver.Command` | دالة |
 | `سيلينيم_وبدريفير_إمبورت_كدب` | `selenium.webdriver.remote.webdriver.import_cdp` | دالة |
-| `سيلينيم_وبدريفير_امتداد_أساس_64_إنكوديد` | `selenium.webdriver.remote.webdriver.ExtensionBase64Encoded` | دالة |
-| `سيلينيم_وبدريفير_امتداد_مسار` | `selenium.webdriver.remote.webdriver.ExtensionPath` | دالة |
 | `سيلينيم_وبدريفير_تشروم` | `selenium.webdriver.Chrome` | دالة |
 | `سيلينيم_وبدريفير_سافاري` | `selenium.webdriver.Safari` | دالة |
 | `سيلينيم_وبدريفير_فيريفوكس` | `selenium.webdriver.Firefox` | دالة |
@@ -9757,16 +9640,10 @@ pip install aiohttp botocore cdp_use dask gevent jedi markdown-it-py mpmath netw
 | `سيلينيم_وهيل_مصدر_أكتينس` | `selenium.webdriver.common.bidi.input.WheelSourceActions` | دالة |
 | `سيلينيم_ويب_امتداد_أنينستال` | `selenium.webdriver.common.bidi.WebExtension.uninstall` | دالة |
 | `سيلينيم_ويب_امتداد_إنستال` | `selenium.webdriver.common.bidi.WebExtension.install` | دالة |
-| `سيلينيم_ويب_امتداد_بروتوكول` | `selenium.webdriver.remote.webdriver.WebExtensionProtocol` | دالة |
-| `سيلينيم_ويب_امتداد_بروتوكول_أنينستال` | `selenium.webdriver.remote.webdriver.WebExtensionProtocol.uninstall` | دالة |
-| `سيلينيم_ويب_امتداد_بروتوكول_إنستال` | `selenium.webdriver.remote.webdriver.WebExtensionProtocol.install` | دالة |
-| `سيلينيم_ويب_امتداد_معرّف` | `selenium.webdriver.common.web_extension.WebExtension.id` | دالة |
-| `سيلينيم_ويب_امتداد_ويب_امتداد` | `selenium.webdriver.common.web_extension.WebExtension` | دالة |
 | `سيلينيم_ويب_دريفير_استثناء` | `selenium.common.WebDriverException` | دالة |
 | `سيلينيم_ويب_دريفير_وايت` | `selenium.webdriver.support.ui.WebDriverWait` | دالة |
 | `سيلينيم_ويب_عنصر` | `selenium.webdriver.common.action_chains.WebElement` | دالة |
 | `سيلينيم_ويب_عنصر_أرسل_مفاتيح` | `selenium.webdriver.common.action_chains.WebElement.send_keys` | دالة |
-| `سيلينيم_ويب_عنصر_أكسيسيبيليتي_سنابشوت` | `selenium.webdriver.common.action_chains.WebElement.accessibility_snapshot` | دالة |
 | `سيلينيم_ويب_عنصر_ابحث_إليمينتس` | `selenium.webdriver.common.action_chains.WebElement.find_elements` | دالة |
 | `سيلينيم_ويب_عنصر_ابحث_عنصر` | `selenium.webdriver.common.action_chains.WebElement.find_element` | دالة |
 | `سيلينيم_ويب_عنصر_امسح` | `selenium.webdriver.common.action_chains.WebElement.clear` | دالة |
